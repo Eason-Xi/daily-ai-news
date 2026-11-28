@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-11-28T05:19:19.404Z",
+    "lastSyncAt": "2026-11-28T19:14:29.135Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-28T05:19:17.909Z"
+        "checkedAt": "2026-11-28T19:14:27.426Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-28T05:19:18.026Z"
+        "checkedAt": "2026-11-28T19:14:27.465Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-28T05:19:18.027Z"
+        "checkedAt": "2026-11-28T19:14:27.467Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-11-28T05:19:18.028Z"
+        "checkedAt": "2026-11-28T19:14:27.468Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-28T05:19:18.029Z"
+        "checkedAt": "2026-11-28T19:14:27.469Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T05:19:18.030Z"
+        "checkedAt": "2026-11-28T19:14:27.470Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T05:19:18.031Z"
+        "checkedAt": "2026-11-28T19:14:27.471Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T05:19:18.031Z"
+        "checkedAt": "2026-11-28T19:14:27.471Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T05:19:18.032Z"
+        "checkedAt": "2026-11-28T19:14:27.472Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-11-28T05:19:18.033Z"
+        "checkedAt": "2026-11-28T19:14:27.474Z"
       }
     ]
   },
@@ -7267,6 +7267,130 @@
         "sourceName": "TechCrunch AI",
         "category": "industry",
         "lang": "en"
+      }
+    ],
+    "2026-11-29": [
+      {
+        "id": "ai_da0dc6110f11",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-28T17:46:47.000Z",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2026-11-28": [
+      {
+        "id": "ai_436413068d19",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T15:09:52.000Z",
+        "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+        "summary": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1696077",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_df37b0d32de3",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T14:38:56.000Z",
+        "title": "200亿美元…史上最贵AI自媒体",
+        "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+        "url": "https://www.qbitai.com/2026/11/513577.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_e8e1df333700",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T14:29:15.000Z",
+        "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+        "summary": "这两天转投Gemini的有福了！",
+        "url": "https://www.qbitai.com/2026/11/513555.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_2106bacacc06",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T14:12:50.000Z",
+        "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+        "url": "https://www.qbitai.com/2026/11/513535.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_3973f080fe72",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T14:00:00.000Z",
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e5fe0a224a12",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T12:53:02.000Z",
+        "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+        "summary": "这还只是热身",
+        "url": "https://www.qbitai.com/2026/11/513507.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_56d0200acd5d",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T12:42:37.000Z",
+        "title": "最新：黎曼猜想证明通过独立验证！",
+        "summary": "六种检查全通过",
+        "url": "https://www.qbitai.com/2026/11/513484.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_ae2e90e03a2d",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T12:25:48.000Z",
+        "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+        "summary": "为了证明黎曼猜想，他已经准备了十几年",
+        "url": "https://www.qbitai.com/2026/11/513463.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1d17e03a65e6",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T05:54:46.000Z",
+        "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+        "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+        "url": "https://www.qbitai.com/2026/11/513428.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
       }
     ]
   },
