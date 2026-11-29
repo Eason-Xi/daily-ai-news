@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-11-28T19:14:29.135Z",
+    "lastSyncAt": "2026-11-29T04:20:49.179Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-28T19:14:27.426Z"
+        "checkedAt": "2026-11-29T04:20:46.524Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-28T19:14:27.465Z"
+        "checkedAt": "2026-11-29T04:20:46.641Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-28T19:14:27.467Z"
+        "checkedAt": "2026-11-29T04:20:46.642Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-11-28T19:14:27.468Z"
+        "checkedAt": "2026-11-29T04:20:46.642Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-28T19:14:27.469Z"
+        "checkedAt": "2026-11-29T04:20:46.643Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T19:14:27.470Z"
+        "checkedAt": "2026-11-29T04:20:46.644Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T19:14:27.471Z"
+        "checkedAt": "2026-11-29T04:20:46.645Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T19:14:27.471Z"
+        "checkedAt": "2026-11-29T04:20:46.646Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-28T19:14:27.472Z"
+        "checkedAt": "2026-11-29T04:20:46.647Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-11-28T19:14:27.474Z"
+        "checkedAt": "2026-11-29T04:20:46.648Z"
       }
     ]
   },
@@ -7270,6 +7270,42 @@
       }
     ],
     "2026-11-29": [
+      {
+        "id": "ai_74f6822caba1",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T03:30:12.000Z",
+        "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "summary": "马斯克：亟需反内鬼机制",
+        "url": "https://www.qbitai.com/2026/11/513611.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_7441c59b5063",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-28T20:45:00.000Z",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_73f44d865de3",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-28T18:54:58.000Z",
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and…",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
       {
         "id": "ai_da0dc6110f11",
         "date": "2026-11-29",
