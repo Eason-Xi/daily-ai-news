@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-11-29T04:20:49.179Z",
+    "lastSyncAt": "2026-11-29T13:52:15.953Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-29T04:20:46.524Z"
+        "checkedAt": "2026-11-29T13:52:13.117Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-29T04:20:46.641Z"
+        "checkedAt": "2026-11-29T13:52:13.150Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-29T04:20:46.642Z"
+        "checkedAt": "2026-11-29T13:52:13.151Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-11-29T04:20:46.642Z"
+        "checkedAt": "2026-11-29T13:52:13.152Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-29T04:20:46.643Z"
+        "checkedAt": "2026-11-29T13:52:13.153Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T04:20:46.644Z"
+        "checkedAt": "2026-11-29T13:52:13.154Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T04:20:46.645Z"
+        "checkedAt": "2026-11-29T13:52:13.155Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T04:20:46.646Z"
+        "checkedAt": "2026-11-29T13:52:13.155Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T04:20:46.647Z"
+        "checkedAt": "2026-11-29T13:52:13.156Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-11-29T04:20:46.648Z"
+        "checkedAt": "2026-11-29T13:52:13.158Z"
       }
     ]
   },
@@ -7270,6 +7270,66 @@
       }
     ],
     "2026-11-29": [
+      {
+        "id": "ai_25cd82e65ef5",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T06:48:54.000Z",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c9dbe3601205",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T06:37:47.000Z",
+        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/11/513695.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_0cd5c035d9b7",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T04:53:48.000Z",
+        "title": "机器人也有“三折叠”了！明年量产进家庭",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/11/513654.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_71513c522a1e",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T04:23:23.000Z",
+        "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+        "summary": "让安全训练持续获得新的挑战与反馈",
+        "url": "https://www.qbitai.com/2026/11/513642.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "safety",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_57613bedcd28",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T04:20:03.000Z",
+        "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+        "summary": "怕是要被Claude给搅黄了",
+        "url": "https://www.qbitai.com/2026/11/513627.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
       {
         "id": "ai_74f6822caba1",
         "date": "2026-11-29",
