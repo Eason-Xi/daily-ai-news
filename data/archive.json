@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-11-29T13:52:15.953Z",
+    "lastSyncAt": "2026-11-30T04:52:35.013Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-29T13:52:13.117Z"
+        "checkedAt": "2026-11-30T04:52:33.466Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-29T13:52:13.150Z"
+        "checkedAt": "2026-11-30T04:52:33.531Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-11-29T13:52:13.151Z"
+        "checkedAt": "2026-11-30T04:52:33.532Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-11-29T13:52:13.152Z"
+        "checkedAt": "2026-11-30T04:52:33.533Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-11-29T13:52:13.153Z"
+        "checkedAt": "2026-11-30T04:52:33.534Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T13:52:13.154Z"
+        "checkedAt": "2026-11-30T04:52:33.535Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T13:52:13.155Z"
+        "checkedAt": "2026-11-30T04:52:33.535Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T13:52:13.155Z"
+        "checkedAt": "2026-11-30T04:52:33.536Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-11-29T13:52:13.156Z"
+        "checkedAt": "2026-11-30T04:52:33.537Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 3,
-        "checkedAt": "2026-11-29T13:52:13.158Z"
+        "count": 5,
+        "checkedAt": "2026-11-30T04:52:33.538Z"
       }
     ]
   },
@@ -1383,6 +1383,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_50902caa4db2",
+        "date": "2026-11-24",
+        "publishedAt": "2026-11-23T19:00:00.000Z",
+        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench),…",
+        "url": "https://huggingface.co/papers/2611.32172",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cab96f47a3a0",
+        "date": "2026-11-24",
+        "publishedAt": "2026-11-23T19:00:00.000Z",
+        "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains…",
+        "url": "https://huggingface.co/papers/2611.32016",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4475366555df",
+        "date": "2026-11-24",
+        "publishedAt": "2026-11-23T19:00:00.000Z",
+        "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records.…",
+        "url": "https://huggingface.co/papers/2611.29912",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_786a4f32021c",
         "date": "2026-11-24",
         "publishedAt": "2026-11-23T18:26:47.000Z",
@@ -2225,6 +2261,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_ca21229ea23a",
+        "date": "2026-11-23",
+        "publishedAt": "2026-11-22T19:00:00.000Z",
+        "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+        "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We…",
+        "url": "https://huggingface.co/papers/2611.30728",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_bed82431ae1f",
         "date": "2026-11-23",
         "publishedAt": "2026-11-22T18:08:43.000Z",
@@ -2413,6 +2461,18 @@
         "title": "Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring",
         "summary": "Agentic pipelines that combine graph detectors, deterministic rules, retrieval-augmented generation and an LLM judge are being proposed to monitor illicit cryptocurrency flows and to write regulation-citing…",
         "url": "https://huggingface.co/papers/2611.29829",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5122d5a24b77",
+        "date": "2026-11-22",
+        "publishedAt": "2026-11-21T19:00:00.000Z",
+        "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+        "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by…",
+        "url": "https://huggingface.co/papers/2611.25214",
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "agent",
@@ -3144,6 +3204,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f16134b84a40",
+        "date": "2026-11-18",
+        "publishedAt": "2026-11-17T19:00:00.000Z",
+        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+        "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay…",
+        "url": "https://huggingface.co/papers/2611.24578",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -5609,6 +5681,54 @@
         "lang": "en"
       },
       {
+        "id": "ai_48f9fdb21c4a",
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+        "summary": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based…",
+        "url": "https://huggingface.co/papers/2611.35051",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c2e63a65c34f",
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+        "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react…",
+        "url": "https://huggingface.co/papers/2611.34920",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_037550e97394",
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+        "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the…",
+        "url": "https://huggingface.co/papers/2611.35081",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d190ec7d3786",
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+        "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation,…",
+        "url": "https://huggingface.co/papers/2611.34043",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_9824edc2f485",
         "date": "2026-11-25",
         "publishedAt": "2026-11-24T18:30:42.000Z",
@@ -6475,6 +6595,126 @@
         "lang": "en"
       },
       {
+        "id": "ai_f52c0ef7033a",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+        "summary": "Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning. Monocular approaches achieve plausible 2D alignment but incur centimeter-scale errors in…",
+        "url": "https://huggingface.co/papers/2611.36203",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f0cd090e6508",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
+        "summary": "Adapting a deployed retrieval encoder can improve domain quality while degrading general retrieval and making existing corpus embeddings incompatible. We introduce Complementary Subspace Expansion (CoSE), which…",
+        "url": "https://huggingface.co/papers/2611.35672",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0c6ae471a22e",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+        "summary": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human…",
+        "url": "https://huggingface.co/papers/2611.36564",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1ac5a08851bd",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+        "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded…",
+        "url": "https://huggingface.co/papers/2611.35782",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a8a39df34368",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+        "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout…",
+        "url": "https://huggingface.co/papers/2611.36088",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e82724b25972",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "Agent Learning from Single-Feedback Deployment Experience",
+        "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they…",
+        "url": "https://huggingface.co/papers/2611.35765",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_51ba7e397652",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+        "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite…",
+        "url": "https://huggingface.co/papers/2611.34703",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6de816736e04",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+        "summary": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while existing methods…",
+        "url": "https://huggingface.co/papers/2611.35700",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e0b68092025b",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+        "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or…",
+        "url": "https://huggingface.co/papers/2611.35430",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3da91fa069ce",
+        "date": "2026-11-26",
+        "publishedAt": "2026-11-25T19:00:00.000Z",
+        "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+        "summary": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an…",
+        "url": "https://huggingface.co/papers/2611.35375",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_c2211ba4f6cd",
         "date": "2026-11-26",
         "publishedAt": "2026-11-25T18:11:46.000Z",
@@ -7271,6 +7511,42 @@
     ],
     "2026-11-29": [
       {
+        "id": "ai_bd47087ce50d",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T15:36:00.000Z",
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b533416a0105",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T14:27:27.000Z",
+        "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "summary": "辍学并加入AI实验室",
+        "url": "https://www.qbitai.com/2026/11/513767.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_250b87931dc5",
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T14:27:14.000Z",
+        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/11/513753.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_25cd82e65ef5",
         "date": "2026-11-29",
         "publishedAt": "2026-11-29T06:48:54.000Z",
@@ -7487,6 +7763,92 @@
         "sourceName": "量子位",
         "category": "model",
         "lang": "zh"
+      },
+      {
+        "id": "ai_5811024c6b70",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T00:50:17.000Z",
+        "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+        "summary": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1696135",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "opensource",
+        "lang": "zh"
+      }
+    ],
+    "2026-11-30": [
+      {
+        "id": "ai_c8c810856e67",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-30T03:41:09.000Z",
+        "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+        "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+        "url": "https://www.qbitai.com/2026/11/513820.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_e661e4b18ac3",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-30T00:41:41.000Z",
+        "title": "3年20倍，自动驾驶卡车开始收「复利」",
+        "summary": "原生货运物理AI",
+        "url": "https://www.qbitai.com/2026/11/513789.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_70f9ab9db8d9",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-30T00:32:59.000Z",
+        "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+        "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1696099",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_60e7dd75a350",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T21:54:57.000Z",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5e8e56494bfe",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T21:43:48.000Z",
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4193f290e672",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T21:29:31.000Z",
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
       }
     ]
   },
