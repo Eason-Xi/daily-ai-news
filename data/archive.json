@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-04T11:53:47.113Z",
+    "lastSyncAt": "2026-12-04T20:00:24.361Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-04T11:53:43.525Z"
+        "checkedAt": "2026-12-04T20:00:19.475Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-04T11:53:43.551Z"
+        "checkedAt": "2026-12-04T20:00:19.599Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-04T11:53:43.552Z"
+        "checkedAt": "2026-12-04T20:00:19.600Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-04T11:53:43.553Z"
+        "checkedAt": "2026-12-04T20:00:19.601Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-04T11:53:43.553Z"
+        "checkedAt": "2026-12-04T20:00:19.602Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T11:53:43.554Z"
+        "checkedAt": "2026-12-04T20:00:19.603Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T11:53:43.554Z"
+        "checkedAt": "2026-12-04T20:00:19.604Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T11:53:43.555Z"
+        "checkedAt": "2026-12-04T20:00:19.604Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T11:53:43.556Z"
+        "checkedAt": "2026-12-04T20:00:19.605Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T11:53:43.557Z"
+        "checkedAt": "2026-12-04T20:00:19.606Z"
       }
     ]
   },
@@ -1440,6 +1440,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_98d5c631745e",
+        "date": "2026-11-24",
+        "publishedAt": "2026-11-23T19:00:00.000Z",
+        "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+        "summary": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static…",
+        "url": "https://huggingface.co/papers/2611.33145",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
         "lang": "en"
       },
       {
@@ -7893,6 +7905,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_308b614dd96b",
+        "date": "2026-11-27",
+        "publishedAt": "2026-11-26T19:00:00.000Z",
+        "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+        "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented…",
+        "url": "https://huggingface.co/papers/2611.36740",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_ec74e9ba2187",
         "date": "2026-11-27",
         "publishedAt": "2026-11-26T16:00:00.000Z",
@@ -9397,6 +9421,18 @@
         "sourceName": "Hugging Face Papers",
         "category": "agent",
         "lang": "en"
+      },
+      {
+        "id": "ai_bffa8b6140ae",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T19:00:00.000Z",
+        "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+        "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation…",
+        "url": "https://huggingface.co/papers/2612.02295",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
       }
     ],
     "2026-12-01": [
@@ -10493,6 +10529,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_f135b040079f",
+        "date": "2026-12-01",
+        "publishedAt": "2026-11-30T19:00:00.000Z",
+        "title": "A possible path towards intelligence",
+        "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural…",
+        "url": "https://huggingface.co/papers/2612.02533",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_c8c168b0022b",
         "date": "2026-12-01",
         "publishedAt": "2026-11-30T18:19:07.000Z",
@@ -11548,6 +11596,54 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1435e40ceeaa",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+        "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their…",
+        "url": "https://huggingface.co/papers/2603.26738",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b992cd106b8a",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "Variable-size Discovery and Representation of Atomic Propositions",
+        "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the…",
+        "url": "https://huggingface.co/papers/2612.04123",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_29bc3a658258",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+        "summary": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene…",
+        "url": "https://huggingface.co/papers/2612.03699",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8976727f10a2",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+        "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the query itself but…",
+        "url": "https://huggingface.co/papers/2612.04567",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -12633,6 +12729,78 @@
         "lang": "en"
       },
       {
+        "id": "ai_bc201ed9dd7d",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+        "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a…",
+        "url": "https://huggingface.co/papers/2612.04874",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8e0c0a9a9b43",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+        "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack…",
+        "url": "https://huggingface.co/papers/2612.06161",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_92b5322e3a9e",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+        "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily…",
+        "url": "https://huggingface.co/papers/2612.05100",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f781187a69f5",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps,…",
+        "url": "https://huggingface.co/papers/2612.06318",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_96688bf78b80",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+        "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place…",
+        "url": "https://huggingface.co/papers/2612.04759",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3c4c5bca2896",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "Probabilistic Transformers for Generative Models",
+        "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate…",
+        "url": "https://huggingface.co/papers/2612.05810",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_046a8de9f559",
         "date": "2026-12-03",
         "publishedAt": "2026-12-02T17:02:00.000Z",
@@ -12694,6 +12862,42 @@
       }
     ],
     "2026-12-04": [
+      {
+        "id": "ai_3acae8b22898",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-04T13:57:34.000Z",
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems…",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0acf9cc3b8f6",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-04T13:00:00.000Z",
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d344f882119e",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-04T12:00:00.000Z",
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The…",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
       {
         "id": "ai_7e06e320dd5c",
         "date": "2026-12-04",
@@ -13521,6 +13725,44 @@
         "sourceName": "爱范儿 AI 精选",
         "category": "agent",
         "lang": "zh"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "id": "ai_7bbc7bca5d17",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-04T18:52:15.000Z",
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4e02ed2490cf",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-04T18:45:03.000Z",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the…",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9d2088865661",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "title": "Expanding AI access for California’s public servants",
+        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
       }
     ]
   },
