@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-04T20:00:24.361Z",
+    "lastSyncAt": "2026-12-05T04:58:46.482Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-04T20:00:19.475Z"
+        "checkedAt": "2026-12-05T04:58:43.028Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-04T20:00:19.599Z"
+        "checkedAt": "2026-12-05T04:58:43.144Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-04T20:00:19.600Z"
+        "checkedAt": "2026-12-05T04:58:43.145Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-04T20:00:19.601Z"
+        "checkedAt": "2026-12-05T04:58:43.146Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-04T20:00:19.602Z"
+        "checkedAt": "2026-12-05T04:58:43.147Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T20:00:19.603Z"
+        "checkedAt": "2026-12-05T04:58:43.148Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T20:00:19.604Z"
+        "checkedAt": "2026-12-05T04:58:43.149Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T20:00:19.604Z"
+        "checkedAt": "2026-12-05T04:58:43.149Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-04T20:00:19.605Z"
+        "checkedAt": "2026-12-05T04:58:43.150Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 10,
-        "checkedAt": "2026-12-04T20:00:19.606Z"
+        "count": 13,
+        "checkedAt": "2026-12-05T04:58:43.152Z"
       }
     ]
   },
@@ -2900,6 +2900,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b90ae5be4b60",
+        "date": "2026-11-21",
+        "publishedAt": "2026-11-20T19:00:00.000Z",
+        "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+        "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination…",
+        "url": "https://huggingface.co/papers/2610.10703",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
         "lang": "en"
       },
       {
@@ -10541,6 +10553,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_1decdf49ac1e",
+        "date": "2026-12-01",
+        "publishedAt": "2026-11-30T19:00:00.000Z",
+        "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+        "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from…",
+        "url": "https://huggingface.co/papers/2612.02599",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_c8c168b0022b",
         "date": "2026-12-01",
         "publishedAt": "2026-11-30T18:19:07.000Z",
@@ -12801,6 +12825,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_9c65820108af",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+        "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and…",
+        "url": "https://huggingface.co/papers/2612.04936",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d43ce859d2a7",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "IPE: Inverse Physics Engine for Video",
+        "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While…",
+        "url": "https://huggingface.co/papers/2612.06280",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_62e605f15f83",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "Diffusion-Based View Synthesis Revisited",
+        "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native…",
+        "url": "https://huggingface.co/papers/2612.06207",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_046a8de9f559",
         "date": "2026-12-03",
         "publishedAt": "2026-12-02T17:02:00.000Z",
@@ -13547,6 +13607,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_6c7d117aaa8b",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "title": "Sierra completes 3 months of work in 2 days with Codex",
+        "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_a9a9d5e638d8",
         "date": "2026-12-04",
         "publishedAt": "2026-12-03T23:15:00.000Z",
@@ -13729,11 +13801,95 @@
     ],
     "2026-12-05": [
       {
+        "id": "ai_30db1fb74498",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T04:00:48.000Z",
+        "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+        "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698821",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_3c6b390a01ab",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T02:03:35.000Z",
+        "title": "用了 AI 之后，我变得不幸福了",
+        "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698631",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1df613d9bd9b",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T01:29:08.000Z",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_14dacce0761f",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T00:28:37.000Z",
+        "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+        "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698837",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c41741ad761b",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T00:14:47.000Z",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_552772799c13",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-04T22:07:35.000Z",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_de80ce686bae",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-04T21:02:42.000Z",
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
         "id": "ai_7bbc7bca5d17",
         "date": "2026-12-05",
         "publishedAt": "2026-12-04T18:52:15.000Z",
         "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
         "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
