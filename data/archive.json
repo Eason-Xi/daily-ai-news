@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-05T04:58:46.482Z",
+    "lastSyncAt": "2026-12-05T13:59:41.820Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T04:58:43.028Z"
+        "checkedAt": "2026-12-05T13:59:37.962Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-05T04:58:43.144Z"
+        "checkedAt": "2026-12-05T13:59:38.014Z"
       },
       {
         "id": "arxiv-ai",
@@ -28,8 +28,8 @@
         "lang": "en",
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
-        "count": 40,
-        "checkedAt": "2026-12-05T04:58:43.145Z"
+        "count": 0,
+        "checkedAt": "2026-12-05T13:59:38.014Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-05T04:58:43.146Z"
+        "checkedAt": "2026-12-05T13:59:38.015Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-05T04:58:43.147Z"
+        "checkedAt": "2026-12-05T13:59:38.016Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T04:58:43.148Z"
+        "checkedAt": "2026-12-05T13:59:38.017Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T04:58:43.149Z"
+        "checkedAt": "2026-12-05T13:59:38.018Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T04:58:43.149Z"
+        "checkedAt": "2026-12-05T13:59:38.018Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T04:58:43.150Z"
+        "checkedAt": "2026-12-05T13:59:38.019Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 13,
-        "checkedAt": "2026-12-05T04:58:43.152Z"
+        "checkedAt": "2026-12-05T13:59:38.020Z"
       }
     ]
   },
@@ -13801,6 +13801,114 @@
     ],
     "2026-12-05": [
       {
+        "id": "ai_8bcc8d770c91",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T13:00:00.000Z",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+        "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_41fc9f5eef6a",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T09:22:59.000Z",
+        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+        "summary": "循环放进编码器，真的更有用吗？",
+        "url": "https://www.qbitai.com/2026/12/515552.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_5e637bc432df",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T09:19:34.000Z",
+        "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+        "summary": "Anthropic公开历代Claude训练底牌",
+        "url": "https://www.qbitai.com/2026/12/515539.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_978c38b9bdf2",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T09:13:19.000Z",
+        "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+        "summary": "1999年，Agent就得有记忆了",
+        "url": "https://www.qbitai.com/2026/12/515519.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_a3523a556e68",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T09:05:18.000Z",
+        "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+        "summary": "两条技术路线，寻找四维空间的反例",
+        "url": "https://www.qbitai.com/2026/12/515507.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_de945fa65a8a",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T07:43:14.000Z",
+        "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+        "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+        "url": "https://www.qbitai.com/2026/12/515458.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_54e552dc6a9e",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T05:18:55.000Z",
+        "title": "最新研究：失眠怕不是缺维D了",
+        "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+        "url": "https://www.qbitai.com/2026/12/515422.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f1ef9dab3b44",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T05:16:43.000Z",
+        "title": "Claude之父：黄仁勋是个贪婪的人",
+        "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+        "url": "https://www.qbitai.com/2026/12/515393.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_49e8d2e4f10f",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T05:13:53.000Z",
+        "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+        "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+        "url": "https://www.qbitai.com/2026/12/515122.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
         "id": "ai_30db1fb74498",
         "date": "2026-12-05",
         "publishedAt": "2026-12-05T04:00:48.000Z",
@@ -13810,6 +13918,30 @@
         "sourceId": "ifanr-ai",
         "sourceName": "爱范儿 AI 精选",
         "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_531481236de3",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T02:55:22.000Z",
+        "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+        "summary": "AI解题就像直接抄答案",
+        "url": "https://www.qbitai.com/2026/12/515109.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_191b5d7a6dcd",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T02:22:46.000Z",
+        "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+        "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+        "url": "https://www.qbitai.com/2026/12/515097.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
         "lang": "zh"
       },
       {
