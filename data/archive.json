@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-06T04:39:31.393Z",
+    "lastSyncAt": "2026-12-06T14:03:23.686Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-06T04:39:29.807Z"
+        "checkedAt": "2026-12-06T14:03:21.473Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-06T04:39:29.873Z"
+        "checkedAt": "2026-12-06T14:03:21.657Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-06T04:39:29.873Z"
+        "checkedAt": "2026-12-06T14:03:21.659Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-06T04:39:29.874Z"
+        "checkedAt": "2026-12-06T14:03:21.660Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-06T04:39:29.875Z"
+        "checkedAt": "2026-12-06T14:03:21.661Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T04:39:29.876Z"
+        "checkedAt": "2026-12-06T14:03:21.662Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T04:39:29.877Z"
+        "checkedAt": "2026-12-06T14:03:21.663Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T04:39:29.877Z"
+        "checkedAt": "2026-12-06T14:03:21.664Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T04:39:29.878Z"
+        "checkedAt": "2026-12-06T14:03:21.665Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 13,
-        "checkedAt": "2026-12-06T04:39:29.879Z"
+        "checkedAt": "2026-12-06T14:03:21.667Z"
       }
     ]
   },
@@ -14078,6 +14078,54 @@
       }
     ],
     "2026-12-06": [
+      {
+        "id": "ai_131e893001ae",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T12:00:00.000Z",
+        "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b8071423cefe",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T07:00:05.000Z",
+        "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+        "summary": "音乐会自己说话 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698533",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d2969712c869",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T04:13:24.000Z",
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "summary": "Agent框架也有苦涩的教训",
+        "url": "https://www.qbitai.com/2026/12/515599.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_71174e4ef883",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T04:01:42.000Z",
+        "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+        "summary": "皮衣换成了夹克，没变的是面临的危机。",
+        "url": "https://www.qbitai.com/2026/12/515585.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
       {
         "id": "ai_e47bdff93966",
         "date": "2026-12-06",
