@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-05T13:59:41.820Z",
+    "lastSyncAt": "2026-12-06T04:39:31.393Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:59:37.962Z"
+        "checkedAt": "2026-12-06T04:39:29.807Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-05T13:59:38.014Z"
+        "checkedAt": "2026-12-06T04:39:29.873Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:59:38.014Z"
+        "checkedAt": "2026-12-06T04:39:29.873Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-05T13:59:38.015Z"
+        "checkedAt": "2026-12-06T04:39:29.874Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-05T13:59:38.016Z"
+        "checkedAt": "2026-12-06T04:39:29.875Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T13:59:38.017Z"
+        "checkedAt": "2026-12-06T04:39:29.876Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T13:59:38.018Z"
+        "checkedAt": "2026-12-06T04:39:29.877Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T13:59:38.018Z"
+        "checkedAt": "2026-12-06T04:39:29.877Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-05T13:59:38.019Z"
+        "checkedAt": "2026-12-06T04:39:29.878Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 13,
-        "checkedAt": "2026-12-05T13:59:38.020Z"
+        "checkedAt": "2026-12-06T04:39:29.879Z"
       }
     ]
   },
@@ -10811,7 +10811,7 @@
         "date": "2026-12-02",
         "publishedAt": "2026-12-02T08:00:00.000Z",
         "title": "Joint statement on transition to post-quantum cryptography",
-        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
         "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
         "sourceId": "openai-news",
         "sourceName": "OpenAI News",
@@ -13801,6 +13801,18 @@
     ],
     "2026-12-05": [
       {
+        "id": "ai_84099a80f39a",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T15:00:00.000Z",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots…",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_8bcc8d770c91",
         "date": "2026-12-05",
         "publishedAt": "2026-12-05T13:00:00.000Z",
@@ -13859,6 +13871,18 @@
         "sourceName": "量子位",
         "category": "agent",
         "lang": "zh"
+      },
+      {
+        "id": "ai_819f28e69b8a",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T09:00:00.000Z",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
       },
       {
         "id": "ai_de945fa65a8a",
@@ -14050,6 +14074,80 @@
         "sourceId": "openai-news",
         "sourceName": "OpenAI News",
         "category": "model",
+        "lang": "en"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "id": "ai_e47bdff93966",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T23:42:33.000Z",
+        "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+        "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1698991",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "safety",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f9c8f6bb2c9b",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T22:46:47.000Z",
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram,…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4e3a8ed43e49",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T20:22:40.000Z",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_aa094c677227",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T19:49:32.000Z",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7a276583ac01",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T18:51:03.000Z",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7a8762607f96",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T16:45:11.000Z",
+        "title": "Jensen Huang does not recall",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
         "lang": "en"
       }
     ]
