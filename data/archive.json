@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-06T14:03:23.686Z",
+    "lastSyncAt": "2026-12-07T04:57:17.298Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-06T14:03:21.473Z"
+        "checkedAt": "2026-12-07T04:57:15.664Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-06T14:03:21.657Z"
+        "checkedAt": "2026-12-07T04:57:15.697Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-06T14:03:21.659Z"
+        "checkedAt": "2026-12-07T04:57:15.698Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-06T14:03:21.660Z"
+        "checkedAt": "2026-12-07T04:57:15.699Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-06T14:03:21.661Z"
+        "checkedAt": "2026-12-07T04:57:15.701Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T14:03:21.662Z"
+        "checkedAt": "2026-12-07T04:57:15.702Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T14:03:21.663Z"
+        "checkedAt": "2026-12-07T04:57:15.703Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T14:03:21.664Z"
+        "checkedAt": "2026-12-07T04:57:15.704Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-06T14:03:21.665Z"
+        "checkedAt": "2026-12-07T04:57:15.705Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 13,
-        "checkedAt": "2026-12-06T14:03:21.667Z"
+        "count": 11,
+        "checkedAt": "2026-12-07T04:57:15.706Z"
       }
     ]
   },
@@ -2303,6 +2303,18 @@
         "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
         "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We…",
         "url": "https://huggingface.co/papers/2611.30728",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c7c90aeacac7",
+        "date": "2026-11-23",
+        "publishedAt": "2026-11-22T19:00:00.000Z",
+        "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+        "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other…",
+        "url": "https://huggingface.co/papers/2611.31397",
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
@@ -5837,6 +5849,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_90de7143b2f4",
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and…",
+        "url": "https://huggingface.co/papers/2611.35062",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_17dea6841667",
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+        "summary": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget…",
+        "url": "https://huggingface.co/papers/2611.34292",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_9824edc2f485",
         "date": "2026-11-25",
         "publishedAt": "2026-11-24T18:30:42.000Z",
@@ -8339,6 +8375,42 @@
         "sourceName": "Hugging Face Papers",
         "category": "agent",
         "lang": "en"
+      },
+      {
+        "id": "ai_1a0443055b2d",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-27T19:00:00.000Z",
+        "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+        "summary": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet…",
+        "url": "https://huggingface.co/papers/2611.38624",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ad987a23e8f5",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-27T19:00:00.000Z",
+        "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+        "summary": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech…",
+        "url": "https://huggingface.co/papers/2611.38824",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6b0fde844a76",
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-27T19:00:00.000Z",
+        "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+        "summary": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution.…",
+        "url": "https://huggingface.co/papers/2611.38651",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
       }
     ],
     "2026-11-30": [
@@ -10565,6 +10637,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_097478422d69",
+        "date": "2026-12-01",
+        "publishedAt": "2026-11-30T19:00:00.000Z",
+        "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+        "summary": "We propose ProxyCam, a proxy-conditioned framework for video reshooting under extreme viewpoint changes. This requires accurately inferring how scene content appears from a new viewpoint and synthesizing previously…",
+        "url": "https://huggingface.co/papers/2612.00794",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_c8c168b0022b",
         "date": "2026-12-01",
         "publishedAt": "2026-11-30T18:19:07.000Z",
@@ -11665,6 +11749,30 @@
         "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
         "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the query itself but…",
         "url": "https://huggingface.co/papers/2612.04567",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9bf1b3f3b555",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+        "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce…",
+        "url": "https://huggingface.co/papers/2612.03336",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_df65b8fdaef0",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+        "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and…",
+        "url": "https://huggingface.co/papers/2612.03822",
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
@@ -12861,6 +12969,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_cb154a704e5c",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "Robots Should Not Start Over",
+        "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences…",
+        "url": "https://huggingface.co/papers/2612.05284",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c9766000c9f1",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+        "summary": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here…",
+        "url": "https://huggingface.co/papers/2612.06455",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1ad71564ddb0",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T19:00:00.000Z",
+        "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+        "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning…",
+        "url": "https://huggingface.co/papers/2612.05783",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_046a8de9f559",
         "date": "2026-12-03",
         "publishedAt": "2026-12-02T17:02:00.000Z",
@@ -13703,6 +13847,54 @@
         "lang": "en"
       },
       {
+        "id": "ai_24f4682613f3",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+        "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon…",
+        "url": "https://huggingface.co/papers/2612.07628",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6a108e10fd4d",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "CodeV: Taming Video Generation via Agentic Coding",
+        "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints,…",
+        "url": "https://huggingface.co/papers/2612.07890",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bb7c53c0d797",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+        "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes…",
+        "url": "https://huggingface.co/papers/2612.07271",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8627cf47ea51",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+        "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by…",
+        "url": "https://huggingface.co/papers/2612.07395",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
         "id": "ai_fedddc22261c",
         "date": "2026-12-04",
         "publishedAt": "2026-12-03T18:00:00.000Z",
@@ -14187,6 +14379,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_e730f935f508",
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-05T16:56:54.000Z",
+        "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/515577.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_7a8762607f96",
         "date": "2026-12-06",
         "publishedAt": "2026-12-05T16:45:11.000Z",
@@ -14196,6 +14400,140 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2026-12-07": [
+      {
+        "id": "ai_a4465501bba0",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T04:00:00.000Z",
+        "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+        "summary": "App 时代过去，苹果需要再革命一次 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1699109",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_2c1811272b1b",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T03:48:56.000Z",
+        "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+        "summary": "大规模回环DiT视频生成模型即将发布",
+        "url": "https://www.qbitai.com/2026/12/515661.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_50551158097f",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T03:47:18.000Z",
+        "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+        "summary": "千禧年七大难题在ShoaI开启全网直播",
+        "url": "https://www.qbitai.com/2026/12/515631.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_fd7bf98e68ed",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T03:25:08.000Z",
+        "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+        "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+        "url": "https://www.qbitai.com/2026/12/515608.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_8d980d61516a",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T00:00:09.000Z",
+        "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+        "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1699040",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_7e6dd98f875f",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T21:42:49.000Z",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_57f715b73365",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T21:03:40.000Z",
+        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "summary": "This was probably inevitable.",
+        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2a38e38936a2",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T20:29:22.000Z",
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_de9e873ad996",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:11:59.000Z",
+        "title": "Apple could build an App Store for AI agents",
+        "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fb3623615be2",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T16:32:36.000Z",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_59c6f2f7c7df",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T16:21:15.000Z",
+        "title": "YouTube is demonetizing AI music",
+        "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
         "lang": "en"
       }
     ]
