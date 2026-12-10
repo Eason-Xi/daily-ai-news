@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-09T08:19:47.216Z",
+    "lastSyncAt": "2026-12-10T01:53:35.802Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-09T08:19:43.827Z"
+        "checkedAt": "2026-12-10T01:53:34.199Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-09T08:19:43.966Z"
+        "checkedAt": "2026-12-10T01:53:34.243Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-09T08:19:43.968Z"
+        "checkedAt": "2026-12-10T01:53:34.244Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-09T08:19:43.969Z"
+        "checkedAt": "2026-12-10T01:53:34.245Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-09T08:19:43.970Z"
+        "checkedAt": "2026-12-10T01:53:34.246Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-09T08:19:43.971Z"
+        "checkedAt": "2026-12-10T01:53:34.247Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-09T08:19:43.972Z"
+        "checkedAt": "2026-12-10T01:53:34.248Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-09T08:19:43.973Z"
+        "checkedAt": "2026-12-10T01:53:34.249Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-09T08:19:43.974Z"
+        "checkedAt": "2026-12-10T01:53:34.250Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 10,
-        "checkedAt": "2026-12-09T08:19:43.976Z"
+        "count": 11,
+        "checkedAt": "2026-12-10T01:53:34.252Z"
       }
     ]
   },
@@ -9637,6 +9637,18 @@
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
         "lang": "en"
+      },
+      {
+        "id": "ai_e2d311713ad5",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T19:00:00.000Z",
+        "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+        "summary": "Developing on-device image models requires considering practical user needs, task types and device resource constraints. However, existing benchmarks provide limited guidance on identifying capability gaps between…",
+        "url": "https://huggingface.co/papers/2610.37599",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
       }
     ],
     "2026-12-01": [
@@ -14303,6 +14315,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_81e157ea2ae5",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "A Simple World Action Model",
+        "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream…",
+        "url": "https://huggingface.co/papers/2612.07966",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d26eaaceba47",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+        "summary": "Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend to drop content, scramble the reading order, and garble formulas and tables when parsing scientific documents. We show that…",
+        "url": "https://huggingface.co/papers/2612.07483",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a7f79926c23c",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+        "summary": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from existing tasks still…",
+        "url": "https://huggingface.co/papers/2612.06757",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_fedddc22261c",
         "date": "2026-12-04",
         "publishedAt": "2026-12-03T18:00:00.000Z",
@@ -16001,6 +16049,78 @@
         "lang": "en"
       },
       {
+        "id": "ai_e78ff9e5a72d",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+        "summary": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and…",
+        "url": "https://huggingface.co/papers/2612.12068",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_066aca730ca1",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+        "summary": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this…",
+        "url": "https://huggingface.co/papers/2612.11879",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2aa4ccf462b4",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+        "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We…",
+        "url": "https://huggingface.co/papers/2612.11416",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_505f76e64b04",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+        "summary": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a…",
+        "url": "https://huggingface.co/papers/2612.11873",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bdccafaed775",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+        "summary": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed…",
+        "url": "https://huggingface.co/papers/2612.10395",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b41cca569a66",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+        "summary": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output…",
+        "url": "https://huggingface.co/papers/2612.11322",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_fb3623615be2",
         "date": "2026-12-07",
         "publishedAt": "2026-12-06T16:32:36.000Z",
@@ -17443,6 +17563,66 @@
         "lang": "en"
       },
       {
+        "id": "ai_88be2f694d00",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+        "summary": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and…",
+        "url": "https://huggingface.co/papers/2612.12957",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_01fc18030a3a",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+        "summary": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single…",
+        "url": "https://huggingface.co/papers/2612.13358",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7f571b836f99",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+        "summary": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural…",
+        "url": "https://huggingface.co/papers/2612.13564",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f75be4bee736",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+        "summary": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render…",
+        "url": "https://huggingface.co/papers/2612.13496",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1ab3dc7e6edc",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+        "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output…",
+        "url": "https://huggingface.co/papers/2612.13444",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_f5e8afd938ec",
         "date": "2026-12-08",
         "publishedAt": "2026-12-07T18:28:21.000Z",
@@ -17468,6 +17648,246 @@
       }
     ],
     "2026-12-09": [
+      {
+        "id": "ai_225819438e51",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T15:49:30.000Z",
+        "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+        "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+        "url": "https://www.qbitai.com/2026/12/516225.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_12ad480e3b51",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T15:25:26.000Z",
+        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+        "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_40e5b3b576d1",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T15:22:15.000Z",
+        "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+        "summary": "白菜价满血MiniMax H3",
+        "url": "https://www.qbitai.com/2026/12/516214.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f176fe470c1f",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T14:54:05.000Z",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8f15e3915103",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T14:30:00.000Z",
+        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "summary": "Google has launched its own breed of cute little AI helpers.",
+        "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_05cea0677172",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T14:30:00.000Z",
+        "title": "Google is rolling out its Gemini AI agent for work",
+        "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will…",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e027dfec1240",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T14:22:13.000Z",
+        "title": "Fraud prevention as a catalyst for growth",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale,…",
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a238565ab542",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T14:00:00.000Z",
+        "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+        "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+        "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c47bd8b024c9",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T13:00:00.000Z",
+        "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+        "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+        "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_97ab3d137e14",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T12:00:00.000Z",
+        "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+        "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning…",
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6de4709edc95",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T12:00:00.000Z",
+        "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+        "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bda14a86c67a",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T11:45:00.000Z",
+        "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+        "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
+        "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_079455330fb8",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T10:24:25.000Z",
+        "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+        "summary": "技术闭环始终取决于核心业务场景。",
+        "url": "https://www.qbitai.com/2026/12/516191.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_4c72fda9bd24",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T10:02:40.000Z",
+        "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+        "summary": "构建智能的前沿，以及用智能去构建的前沿",
+        "url": "https://www.qbitai.com/2026/12/516185.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_82e3b8fd38b7",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T10:00:03.000Z",
+        "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+        "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1699948",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_bb96d857b9d4",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T09:56:30.000Z",
+        "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+        "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+        "url": "https://www.qbitai.com/2026/12/516163.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_e3b2acd81bcb",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T09:03:07.000Z",
+        "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "summary": "全球大模型代码能力强弱分化明显",
+        "url": "https://www.qbitai.com/2026/12/516148.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_e76431827bf2",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T09:00:00.000Z",
+        "title": "How much water and electricity does AI use?",
+        "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_48fc2c34b419",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T08:49:09.000Z",
+        "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+        "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+        "url": "https://www.qbitai.com/2026/12/516144.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_be5b1495ce6a",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T08:26:20.000Z",
+        "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+        "url": "https://www.qbitai.com/2026/12/516116.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
       {
         "id": "ai_d3b07b1e282e",
         "date": "2026-12-09",
@@ -18257,6 +18677,260 @@
         "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "id": "ai_31333bd81bd6",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-10T00:38:14.000Z",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c60eb564e730",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-10T00:09:32.000Z",
+        "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+        "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700019",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_ec8b3cc9d965",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T23:19:04.000Z",
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e83b6d2a5746",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T22:45:59.000Z",
+        "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+        "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+        "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ce6623aceb7d",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T22:26:39.000Z",
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_386249681c5e",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T22:19:32.000Z",
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f4d0bb4938f2",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T21:48:56.000Z",
+        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6c9de9b35b72",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T21:17:22.000Z",
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3156e57c18bd",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T21:00:00.000Z",
+        "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+        "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+        "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1eb0fd16f6a8",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T20:53:13.000Z",
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bbd0e49b6ee3",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T20:04:30.000Z",
+        "title": "AI’s Jevons paradox may be losing steam",
+        "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9ee149d4425a",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:45:00.000Z",
+        "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+        "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+        "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0e8074df34c8",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "summary": "Anthropic is also releasing a curated page of public artifacts.",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f7dad23ebb3d",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T18:20:18.000Z",
+        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed…",
+        "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_550e879ddd76",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5c362c3d49b5",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T17:50:19.000Z",
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4b1864f487e5",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T17:47:47.000Z",
+        "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+        "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3db4b79d8fba",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T17:34:17.000Z",
+        "title": "The transition to post-quantum cryptography is urgent but confusing",
+        "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3539a2a00d2b",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T17:00:00.000Z",
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_839ab3447bb1",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T16:30:00.000Z",
+        "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the…",
+        "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cb517d005a38",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T16:00:00.000Z",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
         "category": "agent",
         "lang": "en"
       }
