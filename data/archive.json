@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-10T20:25:35.267Z",
+    "lastSyncAt": "2026-12-11T12:37:14.014Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-10T20:25:31.841Z"
+        "checkedAt": "2026-12-11T12:37:10.896Z"
       },
       {
         "id": "hf-papers",
@@ -19,8 +19,8 @@
         "lang": "en",
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
-        "count": 20,
-        "checkedAt": "2026-12-10T20:25:31.871Z"
+        "count": 19,
+        "checkedAt": "2026-12-11T12:37:10.931Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-10T20:25:31.872Z"
+        "checkedAt": "2026-12-11T12:37:10.932Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-10T20:25:31.873Z"
+        "checkedAt": "2026-12-11T12:37:10.933Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-10T20:25:31.874Z"
+        "checkedAt": "2026-12-11T12:37:10.933Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-10T20:25:31.875Z"
+        "checkedAt": "2026-12-11T12:37:10.934Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-10T20:25:31.875Z"
+        "checkedAt": "2026-12-11T12:37:10.935Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-10T20:25:31.876Z"
+        "checkedAt": "2026-12-11T12:37:10.936Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-10T20:25:31.877Z"
+        "checkedAt": "2026-12-11T12:37:10.937Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-10T20:25:31.878Z"
+        "checkedAt": "2026-12-11T12:37:10.938Z"
       }
     ]
   },
@@ -9709,6 +9709,18 @@
         "sourceName": "Hugging Face Papers",
         "category": "model",
         "lang": "en"
+      },
+      {
+        "id": "ai_9be40115ca1c",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T19:00:00.000Z",
+        "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+        "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs,…",
+        "url": "https://huggingface.co/papers/2611.40844",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
       }
     ],
     "2026-12-01": [
@@ -17803,6 +17815,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_b7d80ee06f23",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+        "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the…",
+        "url": "https://huggingface.co/papers/2612.13194",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b985042ab405",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+        "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull…",
+        "url": "https://huggingface.co/papers/2612.07307",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_f5e8afd938ec",
         "date": "2026-12-08",
         "publishedAt": "2026-12-07T18:28:21.000Z",
@@ -18765,6 +18801,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_8c0bc2d1fd56",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-08T19:00:00.000Z",
+        "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+        "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern…",
+        "url": "https://huggingface.co/papers/2609.38492",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cbcb7fcf87e2",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-08T19:00:00.000Z",
+        "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+        "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct…",
+        "url": "https://huggingface.co/papers/2612.15277",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6049d945e9c9",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-08T19:00:00.000Z",
+        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+        "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web…",
+        "url": "https://huggingface.co/papers/2612.15230",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_4904b6c2b0b1",
         "date": "2026-12-09",
         "publishedAt": "2026-12-08T18:21:20.000Z",
@@ -19019,6 +19091,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_869e6acd58c4",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-10T12:00:00.000Z",
+        "title": "Additional privacy information for Australian users",
+        "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "url": "https://openai.com/policies/au-privacy-information",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
         "id": "ai_d044094bf572",
         "date": "2026-12-10",
         "publishedAt": "2026-12-10T10:39:10.000Z",
@@ -19076,6 +19160,18 @@
         "sourceId": "wired-ai",
         "sourceName": "WIRED AI",
         "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f21ee4ef23ad",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-10T08:00:00.000Z",
+        "title": "Reconstructing molecular structures with AI",
+        "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
         "lang": "en"
       },
       {
@@ -19631,6 +19727,18 @@
         "lang": "zh"
       },
       {
+        "id": "ai_261780046fa6",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-10T02:38:07.000Z",
+        "title": "替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……",
+        "summary": "如何在创始人的个人影响力之外，建立成熟且有效的管理机制，已经成了和研发下一代 GPU 同样值得重视的问题。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700309",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
         "id": "ai_0ecba7bc17e6",
         "date": "2026-12-10",
         "publishedAt": "2026-12-10T02:00:00.000Z",
@@ -19799,6 +19907,162 @@
         "lang": "en"
       },
       {
+        "id": "ai_d67889607c6f",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Flow Model Post-Training as Representation Distribution Matching",
+        "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified…",
+        "url": "https://huggingface.co/papers/2612.16508",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7d8aa1efed54",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+        "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs…",
+        "url": "https://huggingface.co/papers/2612.16694",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_43e471353575",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+        "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task…",
+        "url": "https://huggingface.co/papers/2612.16400",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_10f21b99b561",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Real-Time VLAs with World Model Foresight",
+        "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is…",
+        "url": "https://huggingface.co/papers/2612.17132",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_829797b7827b",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+        "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling.…",
+        "url": "https://huggingface.co/papers/2612.16118",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d672259a1c1d",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+        "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance…",
+        "url": "https://huggingface.co/papers/2612.16851",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_13059ad95884",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while…",
+        "url": "https://huggingface.co/papers/2612.17336",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_23d9176a6c43",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+        "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly…",
+        "url": "https://huggingface.co/papers/2612.17246",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4728982a762b",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "DONK: Multiplayer World Models with Generative World State",
+        "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features…",
+        "url": "https://huggingface.co/papers/2612.17162",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1715c39d246f",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+        "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning…",
+        "url": "https://huggingface.co/papers/2612.16918",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7b9c5c8b7e80",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+        "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and…",
+        "url": "https://huggingface.co/papers/2612.17181",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_30cc55cb2de5",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+        "summary": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior…",
+        "url": "https://huggingface.co/papers/2612.16496",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2e22234e1826",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+        "summary": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the…",
+        "url": "https://huggingface.co/papers/2612.17232",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_f7dad23ebb3d",
         "date": "2026-12-10",
         "publishedAt": "2026-12-09T18:20:18.000Z",
@@ -19896,6 +20160,642 @@
       }
     ],
     "2026-12-11": [
+      {
+        "id": "ai_31703cc09a86",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T10:00:14.000Z",
+        "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+        "summary": "至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700537",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c5732a93a8de",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T09:07:13.000Z",
+        "title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f1baf605e7d4",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T08:56:09.000Z",
+        "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+        "summary": "我们总要为后人留下一条能够溯流而上的路。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700605",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f5ce7f711bc0",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T07:41:20.000Z",
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5f3bbff17d39",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates…",
+        "url": "https://arxiv.org/abs/2612.15599",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8b483920e327",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending…",
+        "url": "https://arxiv.org/abs/2612.15625",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2c61b796a68c",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations,…",
+        "url": "https://arxiv.org/abs/2612.15631",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0c6b7b7f8fa6",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+        "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions.…",
+        "url": "https://arxiv.org/abs/2612.15677",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_099f8dfab737",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+        "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel…",
+        "url": "https://arxiv.org/abs/2612.15697",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e4d6dbef879b",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+        "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of…",
+        "url": "https://arxiv.org/abs/2612.15820",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8fc781fed1fc",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+        "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many…",
+        "url": "https://arxiv.org/abs/2612.15841",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0b354cf07196",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Personal Agent Market with Verification",
+        "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment…",
+        "url": "https://arxiv.org/abs/2612.15861",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c95a6c8e488d",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+        "summary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on…",
+        "url": "https://arxiv.org/abs/2612.15896",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5989cd6d8ae5",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Agentic Skill Attribution via Causal Graph Discovery",
+        "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store…",
+        "url": "https://arxiv.org/abs/2612.15898",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_12d6fc7b8981",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Can Weight-Space Programming Misalign LLMs?",
+        "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a…",
+        "url": "https://arxiv.org/abs/2612.15908",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_136c2debc7bc",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+        "summary": "arXiv:2612.15929v1 Announce Type: new Abstract: Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the…",
+        "url": "https://arxiv.org/abs/2612.15929",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e565deba6d0d",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+        "summary": "arXiv:2612.15956v1 Announce Type: new Abstract: Online judge systems (OJS) are efficient at verifying the functional correctness of student programs (i.e., whether they pass all test cases), but they often fall short in…",
+        "url": "https://arxiv.org/abs/2612.15956",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9ec545e70f92",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+        "summary": "arXiv:2612.15968v1 Announce Type: new Abstract: While automatic prompt optimization (APO) provides a powerful framework for test-time learning, extending it to long-context reasoning (LCR) introduces new optimization…",
+        "url": "https://arxiv.org/abs/2612.15968",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_70188c075554",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+        "summary": "arXiv:2612.15994v1 Announce Type: new Abstract: Adaptive learning systems need to place learners at useful starting points without making them repeat material they already know or advancing them beyond unmet…",
+        "url": "https://arxiv.org/abs/2612.15994",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b8b645ea7fb6",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
+        "summary": "arXiv:2612.16069v1 Announce Type: new Abstract: Many problems come with expert rules but few labelled examples. We ask what such rules are worth to a neural network, measured in data, parameters and computation. Rules…",
+        "url": "https://arxiv.org/abs/2612.16069",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_aa0486dffd35",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+        "summary": "arXiv:2612.16090v1 Announce Type: new Abstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell…",
+        "url": "https://arxiv.org/abs/2612.16090",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_715e70014b3e",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+        "summary": "arXiv:2612.16098v1 Announce Type: new Abstract: Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an…",
+        "url": "https://arxiv.org/abs/2612.16098",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8a8078fe2390",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+        "summary": "arXiv:2612.16120v1 Announce Type: new Abstract: Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during…",
+        "url": "https://arxiv.org/abs/2612.16120",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d91bdae3b7d3",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+        "summary": "arXiv:2612.16149v1 Announce Type: new Abstract: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or…",
+        "url": "https://arxiv.org/abs/2612.16149",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b23a05ea220e",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+        "summary": "arXiv:2612.16191v1 Announce Type: new Abstract: Customer lifetime value (LTV) prediction over multiple time horizons is crucial for optimizing long-term user engagement and marketing strategies. However, existing LTV…",
+        "url": "https://arxiv.org/abs/2612.16191",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8c84d61ae0e6",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
+        "summary": "arXiv:2612.16233v1 Announce Type: new Abstract: AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months:…",
+        "url": "https://arxiv.org/abs/2612.16233",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_472576fc6c82",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models",
+        "summary": "arXiv:2612.16238v1 Announce Type: new Abstract: Scalar reward models (RMs) compress cues, such as correctness and style, into a single score. When these cues conflict, style can override correctness, causing an…",
+        "url": "https://arxiv.org/abs/2612.16238",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d64a7cec6e8e",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+        "summary": "arXiv:2612.16239v1 Announce Type: new Abstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts…",
+        "url": "https://arxiv.org/abs/2612.16239",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_97633a4b8a5d",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+        "summary": "arXiv:2612.16328v1 Announce Type: new Abstract: Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate…",
+        "url": "https://arxiv.org/abs/2612.16328",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_461fc4238329",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning",
+        "summary": "arXiv:2612.16343v1 Announce Type: new Abstract: Objective: To introduce and evaluate GraphECG, a physically grounded, electrode-based representation of electrocardiograms (ECGs) for graph neural networks (GNNs).…",
+        "url": "https://arxiv.org/abs/2612.16343",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a1e5afc83ea8",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Gender-Aware Explainable AI for Parkinson's Disease Detection from Speech: A Speaker-Level Re-evaluation with Bias Mitigation",
+        "summary": "arXiv:2612.16370v1 Announce Type: new Abstract: Speech changes are an early sign of Parkinson's disease (PD), and acoustic features of sustained vowels are widely used to detect it. An earlier version of this work,…",
+        "url": "https://arxiv.org/abs/2612.16370",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1bc77b047c5f",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+        "summary": "arXiv:2612.16400v1 Announce Type: new Abstract: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and…",
+        "url": "https://arxiv.org/abs/2612.16400",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2a377cd05f8c",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+        "summary": "arXiv:2612.16401v1 Announce Type: new Abstract: The non-determinism of large language models is the fundamental obstacle to deploying them in high-precision domains such as finance, law, medicine, and education, and no…",
+        "url": "https://arxiv.org/abs/2612.16401",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fa988c3ffb88",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+        "summary": "arXiv:2612.16477v1 Announce Type: new Abstract: Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary…",
+        "url": "https://arxiv.org/abs/2612.16477",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_082bbc9cfae2",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor",
+        "summary": "arXiv:2612.16489v1 Announce Type: new Abstract: Containing an online rumor requires deciding when to limit its visibility and when to rebut it. Models that treat the discussion as one stream of messages do not show…",
+        "url": "https://arxiv.org/abs/2612.16489",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b961d0a1670c",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+        "summary": "arXiv:2612.16502v1 Announce Type: new Abstract: As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying…",
+        "url": "https://arxiv.org/abs/2612.16502",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8fb14eec2eca",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+        "summary": "arXiv:2612.16509v1 Announce Type: new Abstract: As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying…",
+        "url": "https://arxiv.org/abs/2612.16509",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d5d12639639d",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "SAHM: Semantic Arabic Hybrid Model for Optimized Query Expansion",
+        "summary": "arXiv:2612.16540v1 Announce Type: new Abstract: This paper presents SAHM (Semantic Arabic Hybrid Model), a novel framework that addresses these challenges through a multifaceted approach to Arabic semantic query…",
+        "url": "https://arxiv.org/abs/2612.16540",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_660f154e1b3d",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Context-Aware Intrinsic Reward for LLM Exploration",
+        "summary": "arXiv:2612.16560v1 Announce Type: new Abstract: Reinforcement Learning (RL) has significantly advanced the capabilities of Large Language Models (LLMs) across a variety of complex tasks. However, RL training for LLMs…",
+        "url": "https://arxiv.org/abs/2612.16560",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b3c029f3b944",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+        "summary": "arXiv:2612.16576v1 Announce Type: new Abstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM…",
+        "url": "https://arxiv.org/abs/2612.16576",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2233c02b3600",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+        "summary": "arXiv:2612.16587v1 Announce Type: new Abstract: Sparse Mixture-of-Experts (MoE) policies equip long-horizon language agents with specialized capacity for diverse interaction contexts. Such policies entail two coupled…",
+        "url": "https://arxiv.org/abs/2612.16587",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7bbec147f64a",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "CS-LoRA: Gradient-Guided Channel Aggregation and Sparse Output Mapping for Low-Rank Adaptation",
+        "summary": "arXiv:2612.16596v1 Announce Type: new Abstract: Low-rank adaptation (LoRA) is widely used for parameter-efficient fine-tuning of foundation models. Existing variants primarily improve efficiency through factor freezing,…",
+        "url": "https://arxiv.org/abs/2612.16596",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5adafa770f58",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+        "summary": "arXiv:2612.16607v1 Announce Type: new Abstract: Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive,…",
+        "url": "https://arxiv.org/abs/2612.16607",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_889896ae6e73",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+        "summary": "arXiv:2612.16618v1 Announce Type: new Abstract: Multi-hop question answering requires large language models (LLMs) to combine evidence distributed across long contexts. Existing approaches face an accuracy-efficiency…",
+        "url": "https://arxiv.org/abs/2612.16618",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_263e403ca27c",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T00:55:42.000Z",
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b3279f3773be",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T00:10:18.000Z",
+        "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+        "summary": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700325",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_989b0723c165",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T00:00:13.000Z",
+        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+        "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b41346c4e77e",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T23:21:20.000Z",
+        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+        "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fdcb2aed703a",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T21:59:56.000Z",
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the…",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2428f0133924",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T21:28:16.000Z",
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_81558f0d6564",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T21:20:03.000Z",
+        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_63ac3dcd4812",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T21:14:59.000Z",
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_75ff0d3aeeb2",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T20:31:32.000Z",
+        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+        "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
       {
         "id": "ai_d02666a7309a",
         "date": "2026-12-11",
