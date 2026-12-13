@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-12T12:47:28.686Z",
+    "lastSyncAt": "2026-12-13T10:37:12.782Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-12T12:47:26.607Z"
+        "checkedAt": "2026-12-13T10:37:10.210Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 19,
-        "checkedAt": "2026-12-12T12:47:26.654Z"
+        "checkedAt": "2026-12-13T10:37:10.288Z"
       },
       {
         "id": "arxiv-ai",
@@ -28,8 +28,8 @@
         "lang": "en",
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
-        "count": 40,
-        "checkedAt": "2026-12-12T12:47:26.655Z"
+        "count": 0,
+        "checkedAt": "2026-12-13T10:37:10.289Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-12T12:47:26.656Z"
+        "checkedAt": "2026-12-13T10:37:10.290Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-12T12:47:26.657Z"
+        "checkedAt": "2026-12-13T10:37:10.291Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-12T12:47:26.658Z"
+        "checkedAt": "2026-12-13T10:37:10.293Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-12T12:47:26.659Z"
+        "checkedAt": "2026-12-13T10:37:10.294Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-12T12:47:26.660Z"
+        "checkedAt": "2026-12-13T10:37:10.294Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-12T12:47:26.662Z"
+        "checkedAt": "2026-12-13T10:37:10.295Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 11,
-        "checkedAt": "2026-12-12T12:47:26.664Z"
+        "checkedAt": "2026-12-13T10:37:10.297Z"
       }
     ]
   },
@@ -21075,6 +21075,18 @@
     ],
     "2026-12-12": [
       {
+        "id": "ai_c30a29ff18af",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-12T13:00:00.000Z",
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+        "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_c4d283eb6713",
         "date": "2026-12-12",
         "publishedAt": "2026-12-12T12:00:00.000Z",
@@ -21744,6 +21756,80 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "safety",
+        "lang": "en"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "id": "ai_843a1389cfa0",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T03:00:08.000Z",
+        "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+        "summary": "GitHub 快成「野生数学顶刊」了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700755",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_534a152f98bc",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T20:50:56.000Z",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1221b6ac4231",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T19:13:02.000Z",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_77fc56c4ac3c",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T18:00:00.000Z",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ee664cb86545",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T17:27:55.000Z",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_be3cd8a1227f",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T17:24:57.000Z",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
         "lang": "en"
       }
     ]
