@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-13T10:37:12.782Z",
+    "lastSyncAt": "2026-12-14T02:49:24.958Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-13T10:37:10.210Z"
+        "checkedAt": "2026-12-14T02:49:23.059Z"
       },
       {
         "id": "hf-papers",
@@ -19,8 +19,8 @@
         "lang": "en",
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
-        "count": 19,
-        "checkedAt": "2026-12-13T10:37:10.288Z"
+        "count": 20,
+        "checkedAt": "2026-12-14T02:49:23.087Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-13T10:37:10.289Z"
+        "checkedAt": "2026-12-14T02:49:23.088Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-13T10:37:10.290Z"
+        "checkedAt": "2026-12-14T02:49:23.089Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-13T10:37:10.291Z"
+        "checkedAt": "2026-12-14T02:49:23.090Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-13T10:37:10.293Z"
+        "checkedAt": "2026-12-14T02:49:23.091Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-13T10:37:10.294Z"
+        "checkedAt": "2026-12-14T02:49:23.091Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-13T10:37:10.294Z"
+        "checkedAt": "2026-12-14T02:49:23.092Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-13T10:37:10.295Z"
+        "checkedAt": "2026-12-14T02:49:23.092Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 11,
-        "checkedAt": "2026-12-13T10:37:10.297Z"
+        "checkedAt": "2026-12-14T02:49:23.093Z"
       }
     ]
   },
@@ -12055,6 +12055,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_90ad87c27e86",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+        "summary": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality…",
+        "url": "https://huggingface.co/papers/2612.03282",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_54892e833f25",
         "date": "2026-12-02",
         "publishedAt": "2026-12-01T18:59:25.000Z",
@@ -18885,6 +18897,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_df11dd00bf2a",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-08T19:00:00.000Z",
+        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+        "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical…",
+        "url": "https://huggingface.co/papers/2612.15490",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_4904b6c2b0b1",
         "date": "2026-12-09",
         "publishedAt": "2026-12-08T18:21:20.000Z",
@@ -21761,6 +21785,114 @@
     ],
     "2026-12-13": [
       {
+        "id": "ai_19c6a327d78a",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T15:00:00.000Z",
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ab4a661aebfb",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T14:40:54.000Z",
+        "title": "2026年度AI十大趋势发布｜量子位智库",
+        "summary": "如何组织智能成为关键命题",
+        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_33305f9d3314",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T14:35:32.000Z",
+        "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+        "summary": "量子计算将以“双指数规律”增长",
+        "url": "https://www.qbitai.com/2026/12/516805.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d159efe47ae9",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T11:30:00.000Z",
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_65ef49363a6e",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T06:52:53.000Z",
+        "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+        "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+        "url": "https://www.qbitai.com/2026/12/516849.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1bd890979664",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T06:30:06.000Z",
+        "title": "OpenAI证明π与e代数独立，只用21页",
+        "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+        "url": "https://www.qbitai.com/2026/12/516837.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_b8f90c705667",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T04:00:17.000Z",
+        "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+        "summary": "“AI时代的奈飞正在冉冉升起”",
+        "url": "https://www.qbitai.com/2026/12/516815.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_10f494f37ac0",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T03:54:26.000Z",
+        "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+        "summary": "数学家已验证",
+        "url": "https://www.qbitai.com/2026/12/516751.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_0c4ee0a0049a",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T03:52:06.000Z",
+        "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+        "summary": "奥特曼：OpenAI彻底回来了",
+        "url": "https://www.qbitai.com/2026/12/516739.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
         "id": "ai_843a1389cfa0",
         "date": "2026-12-13",
         "publishedAt": "2026-12-13T03:00:08.000Z",
@@ -21830,6 +21962,56 @@
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
         "category": "agent",
+        "lang": "en"
+      }
+    ],
+    "2026-12-14": [
+      {
+        "id": "ai_99d272f7036f",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-14T00:01:23.000Z",
+        "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+        "summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1700774",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_e92df6d02485",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T21:51:05.000Z",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_009ee34a540f",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:33:17.000Z",
+        "title": "Claude users’ biggest request is AI safety",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_20e7485230e4",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T16:00:00.000Z",
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "opensource",
         "lang": "en"
       }
     ]
