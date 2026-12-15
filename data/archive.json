@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-14T21:49:05.643Z",
+    "lastSyncAt": "2026-12-15T17:23:56.333Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-14T21:49:03.703Z"
+        "checkedAt": "2026-12-15T17:23:54.372Z"
       },
       {
         "id": "hf-papers",
@@ -19,8 +19,8 @@
         "lang": "en",
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
-        "count": 19,
-        "checkedAt": "2026-12-14T21:49:03.727Z"
+        "count": 20,
+        "checkedAt": "2026-12-15T17:23:54.542Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-14T21:49:03.728Z"
+        "checkedAt": "2026-12-15T17:23:54.544Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-14T21:49:03.729Z"
+        "checkedAt": "2026-12-15T17:23:54.545Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-14T21:49:03.730Z"
+        "checkedAt": "2026-12-15T17:23:54.546Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-14T21:49:03.730Z"
+        "checkedAt": "2026-12-15T17:23:54.548Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-14T21:49:03.731Z"
+        "checkedAt": "2026-12-15T17:23:54.549Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-14T21:49:03.731Z"
+        "checkedAt": "2026-12-15T17:23:54.549Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-14T21:49:03.732Z"
+        "checkedAt": "2026-12-15T17:23:54.551Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 12,
-        "checkedAt": "2026-12-14T21:49:03.733Z"
+        "count": 17,
+        "checkedAt": "2026-12-15T17:23:54.553Z"
       }
     ]
   },
@@ -8085,6 +8085,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_ca3e91348e02",
+        "date": "2026-11-27",
+        "publishedAt": "2026-11-26T19:00:00.000Z",
+        "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+        "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in…",
+        "url": "https://huggingface.co/papers/2612.19103",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_ec74e9ba2187",
         "date": "2026-11-27",
         "publishedAt": "2026-11-26T16:00:00.000Z",
@@ -12103,6 +12115,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_40902ebb2582",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-01T19:00:00.000Z",
+        "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+        "summary": "Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a…",
+        "url": "https://huggingface.co/papers/2612.04027",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_54892e833f25",
         "date": "2026-12-02",
         "publishedAt": "2026-12-01T18:59:25.000Z",
@@ -14504,6 +14528,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_712ff14c6938",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-03T19:00:00.000Z",
+        "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
+        "summary": "Compressing the visual key-value (KV) cache of vision-and-language navigation (VLN) agents involves two decisions: which entries to retain and at what precision to store them. Hybrid methods typically derive both…",
+        "url": "https://huggingface.co/papers/2612.06975",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
         "lang": "en"
       },
       {
@@ -20327,6 +20363,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_47770d296d77",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-09T19:00:00.000Z",
+        "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+        "summary": "Particle-based inference-time steering improves diffusion generation by reallocating computation according to intermediate rewards, but typically overlooks inter-particle geometry. Reward-driven replacement can…",
+        "url": "https://huggingface.co/papers/2612.16641",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_f7dad23ebb3d",
         "date": "2026-12-10",
         "publishedAt": "2026-12-09T18:20:18.000Z",
@@ -21265,6 +21313,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_adafc1e55abd",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T19:00:00.000Z",
+        "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+        "summary": "Large language models are increasingly trained and deployed in lower-precision formats such as 4-bit and 8-bit floating point. Yet most public recipes for reinforcement-learning (RL) post-training convert such a model…",
+        "url": "https://huggingface.co/papers/2612.18291",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_caf9639ea49a",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T19:00:00.000Z",
+        "title": "Continual Facial Deepfake Detection Using Relative Representations",
+        "summary": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve…",
+        "url": "https://huggingface.co/papers/2612.18270",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6d67acea2336",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T19:00:00.000Z",
+        "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+        "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each…",
+        "url": "https://huggingface.co/papers/2612.18693",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_462c3e4ce92d",
         "date": "2026-12-11",
         "publishedAt": "2026-12-10T18:49:39.000Z",
@@ -21975,6 +22059,54 @@
         "lang": "en"
       },
       {
+        "id": "ai_ceb940a79422",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+        "summary": "We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages,…",
+        "url": "https://huggingface.co/papers/2612.20086",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_86c4aee86b7c",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
+        "summary": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and…",
+        "url": "https://huggingface.co/papers/2607.27955",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_970d69142c9e",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+        "summary": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more energy. Routers that pick the model from the prompt barely…",
+        "url": "https://huggingface.co/papers/2612.19911",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_43034135f0e5",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+        "summary": "Training a foundational vision-language-action (VLA) policy across robot demonstrations, human demonstrations, and unlabeled egocentric videos faces embodiment mismatch and asymmetric supervision. Under this…",
+        "url": "https://huggingface.co/papers/2612.19892",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_d3b3949e6ff9",
         "date": "2026-12-12",
         "publishedAt": "2026-12-11T18:23:07.000Z",
@@ -22157,6 +22289,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_d7aa62aef69c",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T19:00:00.000Z",
+        "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+        "summary": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs…",
+        "url": "https://huggingface.co/papers/2612.21036",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_77fc56c4ac3c",
         "date": "2026-12-13",
         "publishedAt": "2026-12-12T18:00:00.000Z",
@@ -22240,6 +22384,18 @@
         "sourceId": "wired-ai",
         "sourceName": "WIRED AI",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_763f7b94f118",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "title": "Preserving human understanding in the age of superintelligence",
+        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "safety",
         "lang": "en"
       },
       {
@@ -22963,6 +23119,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_e7d1442e1656",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b14c2b6f4293",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "title": "How teams across MIXI build software with Codex",
+        "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "url": "https://openai.com/business/customer-stories/mixi-codex",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_e92df6d02485",
         "date": "2026-12-14",
         "publishedAt": "2026-12-13T21:51:05.000Z",
@@ -22984,6 +23164,102 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3f4189803277",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+        "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and…",
+        "url": "https://huggingface.co/papers/2612.22396",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6fdabe1388fa",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
+        "summary": "When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit an earthquake test that fits and scores the same simulated catalogs and drops observed events…",
+        "url": "https://huggingface.co/papers/2612.21959",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7a7925849a25",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+        "summary": "Mainstream Video Large Language Models (Video-LLMs) rely on a single static image-semantic visual encoder paired with sparse frame sampling. While effective for general scene comprehension, this single-stream paradigm…",
+        "url": "https://huggingface.co/papers/2612.21727",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_04de41762b3c",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+        "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion…",
+        "url": "https://huggingface.co/papers/2612.22942",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f3517b3c8be6",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+        "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as…",
+        "url": "https://huggingface.co/papers/2612.21946",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c921494b5b17",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+        "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how…",
+        "url": "https://huggingface.co/papers/2612.22746",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_55d92d8e1a0a",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+        "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a…",
+        "url": "https://huggingface.co/papers/2612.21970",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b7edb1be2f68",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+        "summary": "Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained…",
+        "url": "https://huggingface.co/papers/2612.22772",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
         "lang": "en"
       },
       {
@@ -23012,6 +23288,762 @@
       }
     ],
     "2026-12-15": [
+      {
+        "id": "ai_0f14ce5d6915",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T15:11:14.000Z",
+        "title": "Nvidia reportedly pauses AI chip shipments to China",
+        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2451a939ecd7",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T14:00:00.000Z",
+        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_834d7a8af2e7",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T13:13:03.000Z",
+        "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+        "summary": "AI 可以越来越复杂，但使用 AI 应该越来越简单。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701553",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_cb009366685f",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T12:41:58.000Z",
+        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9eb48f9693ec",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T12:24:20.000Z",
+        "title": "Claude now lets you create widgets on iOS and Android",
+        "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c8211fa74e7c",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
+        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_650a8d19d1a5",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T12:00:00.000Z",
+        "title": "In 2026, AI entertainment was still too sloppy for its own good",
+        "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f75bb34ebc0e",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T11:30:59.000Z",
+        "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+        "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that…",
+        "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b6f0c9e2b566",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T10:00:00.000Z",
+        "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+        "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+        "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_49aacc272393",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T09:12:17.000Z",
+        "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+        "summary": "终于来了！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701630",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_2897132784fb",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T08:24:23.000Z",
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will…",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b998739adf02",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T08:00:00.000Z",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f654184323ec",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T07:06:14.000Z",
+        "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+        "summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701296",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_bf800e713c76",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T07:00:37.000Z",
+        "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+        "summary": "成也隐私，败也隐私 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701566",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_6276ecf02783",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T06:00:00.000Z",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b7e79d8a7c8b",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+        "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across…",
+        "url": "https://arxiv.org/abs/2612.19048",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_299b6b98a19f",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "The Last Mile of Model Safety: Targeted Model Repair",
+        "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded…",
+        "url": "https://arxiv.org/abs/2612.19057",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_96b0f98fe457",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+        "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared,…",
+        "url": "https://arxiv.org/abs/2612.19067",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2cef7356d2f2",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+        "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow…",
+        "url": "https://arxiv.org/abs/2612.19157",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e5525d798b5d",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+        "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the…",
+        "url": "https://arxiv.org/abs/2612.19200",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a9e79d34331d",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+        "summary": "arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls…",
+        "url": "https://arxiv.org/abs/2612.19215",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c3da5508b9d3",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "summary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather…",
+        "url": "https://arxiv.org/abs/2612.19228",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fb4b2ad5bb97",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+        "summary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive…",
+        "url": "https://arxiv.org/abs/2612.19234",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6c2108ef58a0",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+        "summary": "arXiv:2612.19275v1 Announce Type: new Abstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a…",
+        "url": "https://arxiv.org/abs/2612.19275",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_83939f665fc0",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+        "summary": "arXiv:2612.19276v1 Announce Type: new Abstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy.…",
+        "url": "https://arxiv.org/abs/2612.19276",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b6811c234d71",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+        "summary": "arXiv:2612.19277v1 Announce Type: new Abstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or…",
+        "url": "https://arxiv.org/abs/2612.19277",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_93ab46aeac7a",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+        "summary": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the…",
+        "url": "https://arxiv.org/abs/2612.19294",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8073aed7666a",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+        "summary": "arXiv:2612.19310v1 Announce Type: new Abstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently…",
+        "url": "https://arxiv.org/abs/2612.19310",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e8fc4e553bee",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Automating Auditing Games of Sandbagging",
+        "summary": "arXiv:2612.19345v1 Announce Type: new Abstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this…",
+        "url": "https://arxiv.org/abs/2612.19345",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7e34849dc0d7",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+        "summary": "arXiv:2612.19368v1 Announce Type: new Abstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization…",
+        "url": "https://arxiv.org/abs/2612.19368",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e6bda73036c1",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+        "summary": "arXiv:2612.19399v1 Announce Type: new Abstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI…",
+        "url": "https://arxiv.org/abs/2612.19399",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_461020438f29",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+        "summary": "arXiv:2612.19407v1 Announce Type: new Abstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream…",
+        "url": "https://arxiv.org/abs/2612.19407",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b2cb0d64b98b",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+        "summary": "arXiv:2612.19411v1 Announce Type: new Abstract: Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token…",
+        "url": "https://arxiv.org/abs/2612.19411",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_26e80215c7d6",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+        "summary": "arXiv:2612.19412v1 Announce Type: new Abstract: In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized,…",
+        "url": "https://arxiv.org/abs/2612.19412",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9917da093880",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+        "summary": "arXiv:2612.19414v1 Announce Type: new Abstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate,…",
+        "url": "https://arxiv.org/abs/2612.19414",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_37b3d4f3e2ec",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+        "summary": "arXiv:2612.19424v1 Announce Type: new Abstract: LLM agents in generate-check-revise loops accept or revise their outputs based on reports from imperfect automated verifiers, yet how those reports are shown to the agent…",
+        "url": "https://arxiv.org/abs/2612.19424",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_564f98fbe865",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+        "summary": "arXiv:2612.19432v1 Announce Type: new Abstract: Corruption in public procurement is mostly detected ex-post after a contract has been awarded. Yet the manipulation often takes place earlier, when eligibility…",
+        "url": "https://arxiv.org/abs/2612.19432",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f7139fc05de1",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+        "summary": "arXiv:2612.19445v1 Announce Type: new Abstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how…",
+        "url": "https://arxiv.org/abs/2612.19445",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f593b22daaf8",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+        "summary": "arXiv:2612.19471v1 Announce Type: new Abstract: Roadside and edge GPUs can serve large language model (LLM) queries for vehicles and IoT devices, with a cloud GPU for overflow. A digital twin of the edge can decide…",
+        "url": "https://arxiv.org/abs/2612.19471",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cb7ec134a5b9",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "A Workforce Agent for Labor Market Question and Answering",
+        "summary": "arXiv:2612.19497v1 Announce Type: new Abstract: The global labor market is in constant flux, driven by technological advancement, demographic change, and evolving skill dynamics. These shifts intensify the complexity of…",
+        "url": "https://arxiv.org/abs/2612.19497",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9d21a9707997",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+        "summary": "arXiv:2612.19499v1 Announce Type: new Abstract: Multi-turn LLM agents rely on context management for concise prompts and prefix caching for KV-cache reuse. However, editing historical prompts breaks prefix matching and…",
+        "url": "https://arxiv.org/abs/2612.19499",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_08157db63d68",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Understanding Complementarity Among Process Reward Models",
+        "summary": "arXiv:2612.19505v1 Announce Type: new Abstract: Process reward models (PRMs) score intermediate steps of LLM reasoning, yet different designs are usually studied separately, leaving their relationships and potential…",
+        "url": "https://arxiv.org/abs/2612.19505",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_67aa6e5ef211",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Auditable vision language model consensus for citywide property condition monitoring",
+        "summary": "arXiv:2612.19513v1 Announce Type: new Abstract: Property-condition surveys guide urban inspection and investment but are costly to repeat. With the City of Des Moines, we develop an auditable workflow in which three…",
+        "url": "https://arxiv.org/abs/2612.19513",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ba2e8f2687b5",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+        "summary": "arXiv:2612.19545v1 Announce Type: new Abstract: Analog circuit design is a reasoning-intensive process that requires designers to analyze circuit behavior. Large language models (LLMs) have advanced analog design…",
+        "url": "https://arxiv.org/abs/2612.19545",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a0166129f4b1",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Physics-Informed Learning for Quadrotor Dynamics",
+        "summary": "arXiv:2612.19549v1 Announce Type: new Abstract: A data-driven learned quadrotor dynamic model can predict force and torque based on features such as motor speeds and velocity, but the error in the prediction may…",
+        "url": "https://arxiv.org/abs/2612.19549",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_08329312e86e",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+        "summary": "arXiv:2612.19555v1 Announce Type: new Abstract: Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream…",
+        "url": "https://arxiv.org/abs/2612.19555",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ed70253695a4",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+        "summary": "arXiv:2612.19557v1 Announce Type: new Abstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user…",
+        "url": "https://arxiv.org/abs/2612.19557",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_608e9b51ec3d",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems",
+        "summary": "arXiv:2612.19570v1 Announce Type: new Abstract: Enterprise deployments of large language models accumulate LoRA adapters across domains, tasks, and clients. Without lifecycle management, these ecosystems become…",
+        "url": "https://arxiv.org/abs/2612.19570",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5f07dff69bb3",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+        "summary": "arXiv:2612.19580v1 Announce Type: new Abstract: Organisations increasingly specialise small language models (SLMs) for domain tasks, but before any training they must decide whether to fine-tune at all, which adaptation…",
+        "url": "https://arxiv.org/abs/2612.19580",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8f2cd59b478c",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "When the Reviewer Goes Silent, Who Answers the Rebuttal?",
+        "summary": "arXiv:2612.19583v1 Announce Type: new Abstract: Peer review for computer science conference papers often depends not only on the initial reviews but also on how reviewers re-engage after authors submit a rebuttal. When…",
+        "url": "https://arxiv.org/abs/2612.19583",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f0c211a177b4",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+        "summary": "arXiv:2612.19624v1 Announce Type: new Abstract: As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply with context-specific privacy…",
+        "url": "https://arxiv.org/abs/2612.19624",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c94d4f2d2023",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+        "summary": "arXiv:2612.19625v1 Announce Type: new Abstract: Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad…",
+        "url": "https://arxiv.org/abs/2612.19625",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9ce4561169f3",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
+        "summary": "arXiv:2612.19667v1 Announce Type: new Abstract: Proactive recommendation aims to guide users beyond their existing preferences and cultivate interest in target items. Existing approaches typically achieve this goal…",
+        "url": "https://arxiv.org/abs/2612.19667",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_988335b36827",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "Context Bounded Plans for Hierarchical Task Networks",
+        "summary": "arXiv:2612.19684v1 Announce Type: new Abstract: Hierarchical Task Network Planning (HTN Planning) is a well-studied framework for planning that allows to express complex constraints on the solutions of the underlying…",
+        "url": "https://arxiv.org/abs/2612.19684",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d1bafbeeb547",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "title": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
+        "summary": "arXiv:2612.19718v1 Announce Type: new Abstract: We introduce SARA (Stepwise Advisory Agent with Counterfactual Repair Augmentation), a dual-agent framework where an advisory agent repairs a failed trajectory from the…",
+        "url": "https://arxiv.org/abs/2612.19718",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1b47901f1f26",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T02:56:52.000Z",
+        "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+        "summary": "LLM is all you need. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701500",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d4740bd9bbe6",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T02:48:18.000Z",
+        "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+        "summary": "饭入愁肠愁更愁 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701474",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f55774e7c07d",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T02:36:03.000Z",
+        "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+        "summary": "少洗一次澡，多聊三千年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701436",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d55d23995357",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T02:35:57.000Z",
+        "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+        "summary": "坚持理念，也要提速 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701040",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d0d6fb3cfc31",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T01:04:31.000Z",
+        "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+        "summary": "当 45 秒变成及格线之后，AI 视频迈入「成片时代」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701381",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_375bba7ee0e5",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T00:46:47.000Z",
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8e53104d64ea",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T00:04:35.000Z",
+        "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+        "summary": "· 法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任 · 豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案 · 希捷未来四个季度的机械硬盘产能已售罄 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701326",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_b2f3e0f614c2",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T22:52:57.000Z",
+        "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1701279",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
       {
         "id": "ai_1efe02627213",
         "date": "2026-12-15",
@@ -23100,7 +24132,7 @@
         "id": "ai_d84290cc0bf0",
         "date": "2026-12-15",
         "publishedAt": "2026-12-14T18:07:49.000Z",
-        "title": "The AI clone economy",
+        "title": "We might be easier to clone than we think",
         "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a…",
         "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
         "sourceId": "mit-ai",
@@ -23175,6 +24207,68 @@
         "title": "Gemini AI is getting a Muse-like agentic makeover",
         "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…",
         "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_159b9c9c724d",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T17:00:00.000Z",
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "id": "ai_a06404bd8c75",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T16:46:04.000Z",
+        "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+        "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b790b8dd77f6",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T16:42:22.000Z",
+        "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+        "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+        "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_dd7b1108263f",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T16:30:00.000Z",
+        "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+        "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ee0c297df332",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T16:03:16.000Z",
+        "title": "Public’s new trading platform is built around AI",
+        "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
         "category": "agent",
