@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-16T10:28:32.526Z",
+    "lastSyncAt": "2026-12-16T20:31:26.838Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-16T10:28:30.835Z"
+        "checkedAt": "2026-12-16T20:31:24.788Z"
       },
       {
         "id": "hf-papers",
@@ -19,8 +19,8 @@
         "lang": "en",
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
-        "count": 20,
-        "checkedAt": "2026-12-16T10:28:30.880Z"
+        "count": 19,
+        "checkedAt": "2026-12-16T20:31:24.823Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-16T10:28:30.882Z"
+        "checkedAt": "2026-12-16T20:31:24.825Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-16T10:28:30.883Z"
+        "checkedAt": "2026-12-16T20:31:24.826Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-16T10:28:30.884Z"
+        "checkedAt": "2026-12-16T20:31:24.826Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T10:28:30.885Z"
+        "checkedAt": "2026-12-16T20:31:24.828Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T10:28:30.886Z"
+        "checkedAt": "2026-12-16T20:31:24.828Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T10:28:30.886Z"
+        "checkedAt": "2026-12-16T20:31:24.829Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T10:28:30.887Z"
+        "checkedAt": "2026-12-16T20:31:24.830Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 15,
-        "checkedAt": "2026-12-16T10:28:30.889Z"
+        "checkedAt": "2026-12-16T20:31:24.832Z"
       }
     ]
   },
@@ -18019,6 +18019,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_b6b5174e1d67",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+        "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously…",
+        "url": "https://huggingface.co/papers/2612.12715",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_20e8809cb721",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+        "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track…",
+        "url": "https://huggingface.co/papers/2612.12963",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_f5e8afd938ec",
         "date": "2026-12-08",
         "publishedAt": "2026-12-07T18:28:21.000Z",
@@ -24465,6 +24489,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_40021c67cbf1",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "Theta: A Foundation Model of Neural Networks",
+        "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of…",
+        "url": "https://huggingface.co/papers/2612.25075",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_54f01e344433",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+        "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU,…",
+        "url": "https://huggingface.co/papers/2612.25078",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_6766033d8d60",
         "date": "2026-12-15",
         "publishedAt": "2026-12-14T18:32:19.000Z",
@@ -24587,6 +24635,186 @@
     ],
     "2026-12-16": [
       {
+        "id": "ai_07a97e6e0ca0",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T15:54:58.000Z",
+        "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+        "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_abd11cb3bd40",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T15:45:27.000Z",
+        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features…",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3cec60e80b7a",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T15:34:04.000Z",
+        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+        "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+        "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c871c7e258dc",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T14:00:00.000Z",
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_754c96374800",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T14:00:00.000Z",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review…",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8a0274001126",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T13:30:00.000Z",
+        "title": "Modernizing enterprise infrastructure for AI",
+        "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that…",
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c08d0e268cda",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T13:13:06.000Z",
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3e457bc6400d",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T13:00:00.000Z",
+        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+        "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_50a4dae2f9d5",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T13:00:00.000Z",
+        "title": "Making data security an advantage in the AI era",
+        "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming…",
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_91d0dd82b0c3",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T12:00:00.000Z",
+        "title": "AI shopping is glitchy, messy, and maybe great for business",
+        "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the…",
+        "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a6ffcba90b60",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T11:45:00.000Z",
+        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+        "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+        "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c436e345cd6f",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T11:00:00.000Z",
+        "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+        "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+        "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5a63369f1e55",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T10:43:47.000Z",
+        "title": "李连杰，已经在用Seedance 2.6了！",
+        "summary": "用上了5年前的芯片",
+        "url": "https://www.qbitai.com/2026/12/517567.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_8e5e5fdfd5ad",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T10:42:32.000Z",
+        "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+        "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+        "url": "https://www.qbitai.com/2026/12/517585.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_acd62dc992a1",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T09:43:28.000Z",
+        "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+        "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+        "url": "https://www.qbitai.com/2026/12/517538.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_951a24848315",
         "date": "2026-12-16",
         "publishedAt": "2026-12-16T09:31:35.000Z",
@@ -24595,6 +24823,30 @@
         "url": "https://www.ifanr.com/1701064",
         "sourceId": "ifanr-ai",
         "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_ed0c767e01fe",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T07:33:27.000Z",
+        "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+        "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+        "url": "https://www.qbitai.com/2026/12/517531.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1f6938fe0d0f",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T07:17:20.000Z",
+        "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+        "summary": "多场景交互AI硬件解决方案发布",
+        "url": "https://www.qbitai.com/2026/12/517527.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
         "category": "agent",
         "lang": "zh"
       },
@@ -25083,12 +25335,48 @@
         "date": "2026-12-16",
         "publishedAt": "2026-12-16T03:42:00.000Z",
         "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "summary": "Muse app will be available only on iOS in India at launch",
+        "summary": "The Muse app will be available only on iOS in India at launch.",
         "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "industry",
         "lang": "en"
+      },
+      {
+        "id": "ai_0d594a80eba8",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T01:45:06.000Z",
+        "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+        "summary": "怎么开的？没准你也能自己搓一个",
+        "url": "https://www.qbitai.com/2026/12/517519.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_5f77e90727d0",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T01:18:27.000Z",
+        "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+        "summary": "“每瓦吞吐量就是收入。”",
+        "url": "https://www.qbitai.com/2026/12/517511.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_24f8da0b746e",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T00:30:35.000Z",
+        "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+        "summary": "重塑算力分配",
+        "url": "https://www.qbitai.com/2026/12/517503.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
       },
       {
         "id": "ai_0f4da7e8e876",
@@ -25112,6 +25400,18 @@
         "sourceId": "openai-news",
         "sourceName": "OpenAI News",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4c652b419848",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "title": "How Brex is testing Daybreak to speed up security reviews",
+        "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "safety",
         "lang": "en"
       },
       {
@@ -25313,6 +25613,80 @@
         "title": "Public’s new trading platform is built around AI",
         "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface…",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "id": "ai_21428610be62",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T19:13:34.000Z",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+        "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ea7daf6e72e1",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T18:30:00.000Z",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2d5e1291902f",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T18:20:59.000Z",
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
+        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c8e5bc1811e8",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T18:00:00.000Z",
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+        "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7df2261b845a",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T17:39:53.000Z",
+        "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+        "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b58f395e0bf1",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T16:33:19.000Z",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
         "category": "agent",
