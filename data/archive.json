@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-17T11:19:45.768Z",
+    "lastSyncAt": "2026-12-17T17:24:08.099Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-17T11:19:43.125Z"
+        "checkedAt": "2026-12-17T17:24:06.230Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-17T11:19:43.303Z"
+        "checkedAt": "2026-12-17T17:24:06.272Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-17T11:19:43.304Z"
+        "checkedAt": "2026-12-17T17:24:06.273Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-17T11:19:43.305Z"
+        "checkedAt": "2026-12-17T17:24:06.274Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-17T11:19:43.306Z"
+        "checkedAt": "2026-12-17T17:24:06.275Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-17T11:19:43.307Z"
+        "checkedAt": "2026-12-17T17:24:06.277Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-17T11:19:43.308Z"
+        "checkedAt": "2026-12-17T17:24:06.278Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-17T11:19:43.309Z"
+        "checkedAt": "2026-12-17T17:24:06.279Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-17T11:19:43.310Z"
+        "checkedAt": "2026-12-17T17:24:06.280Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 15,
-        "checkedAt": "2026-12-17T11:19:43.311Z"
+        "count": 13,
+        "checkedAt": "2026-12-17T17:24:06.282Z"
       }
     ]
   },
@@ -24971,6 +24971,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_38e79ea7aadc",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T12:37:31.000Z",
+        "title": "Fast Weight External Memory",
+        "summary": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained…",
+        "url": "https://huggingface.co/papers/2612.27029",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_91d0dd82b0c3",
         "date": "2026-12-16",
         "publishedAt": "2026-12-16T12:00:00.000Z",
@@ -24992,6 +25004,18 @@
         "sourceId": "wired-ai",
         "sourceName": "WIRED AI",
         "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3aece7464610",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T11:05:24.000Z",
+        "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+        "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages…",
+        "url": "https://huggingface.co/papers/2612.26861",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
         "lang": "en"
       },
       {
@@ -25089,6 +25113,18 @@
         "sourceName": "量子位",
         "category": "agent",
         "lang": "zh"
+      },
+      {
+        "id": "ai_dfcd0a180e48",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T06:09:37.000Z",
+        "title": "Online Context Distillation: Learning from a Single Forward Pass",
+        "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that…",
+        "url": "https://huggingface.co/papers/2612.26372",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
       },
       {
         "id": "ai_66353d85ff89",
@@ -25907,6 +25943,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_f51b08f381ec",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T19:00:00.000Z",
+        "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+        "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given…",
+        "url": "https://huggingface.co/papers/2612.27220",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_3765540da7d1",
         "date": "2026-12-16",
         "publishedAt": "2026-12-15T18:46:25.000Z",
@@ -26016,6 +26064,66 @@
       }
     ],
     "2026-12-17": [
+      {
+        "id": "ai_dd7959584f00",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T15:21:16.000Z",
+        "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+        "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+        "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0fefa541990c",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T15:00:00.000Z",
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute,…",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_37aec233da59",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T14:30:22.000Z",
+        "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+        "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_beea060f0914",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T13:30:00.000Z",
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users…",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b5547fd7f169",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T11:45:00.000Z",
+        "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+        "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+        "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
       {
         "id": "ai_69a744ffe4b5",
         "date": "2026-12-17",
@@ -26758,6 +26866,32 @@
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
         "category": "agent",
+        "lang": "en"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "id": "ai_c2e6e3b30e96",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T17:00:00.000Z",
+        "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+        "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2fd7c44a922f",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T17:00:00.000Z",
+        "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+        "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+        "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
         "lang": "en"
       }
     ]
