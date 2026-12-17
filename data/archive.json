@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-16T20:31:26.838Z",
+    "lastSyncAt": "2026-12-17T03:45:42.439Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-16T20:31:24.788Z"
+        "checkedAt": "2026-12-17T03:45:40.126Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 19,
-        "checkedAt": "2026-12-16T20:31:24.823Z"
+        "checkedAt": "2026-12-17T03:45:40.172Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-16T20:31:24.825Z"
+        "checkedAt": "2026-12-17T03:45:40.174Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-16T20:31:24.826Z"
+        "checkedAt": "2026-12-17T03:45:40.175Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-16T20:31:24.826Z"
+        "checkedAt": "2026-12-17T03:45:40.176Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T20:31:24.828Z"
+        "checkedAt": "2026-12-17T03:45:40.177Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T20:31:24.828Z"
+        "checkedAt": "2026-12-17T03:45:40.178Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T20:31:24.829Z"
+        "checkedAt": "2026-12-17T03:45:40.179Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-16T20:31:24.830Z"
+        "checkedAt": "2026-12-17T03:45:40.180Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 15,
-        "checkedAt": "2026-12-16T20:31:24.832Z"
+        "checkedAt": "2026-12-17T03:45:40.182Z"
       }
     ]
   },
@@ -16385,6 +16385,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_a390fd66db61",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "Residual Ordered Action Tokenization",
+        "summary": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning.…",
+        "url": "https://huggingface.co/papers/2612.00919",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_fb3623615be2",
         "date": "2026-12-07",
         "publishedAt": "2026-12-06T16:32:36.000Z",
@@ -18037,6 +18049,18 @@
         "title": "WildTrack3D: Metric 3D Tracking in the Wild",
         "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track…",
         "url": "https://huggingface.co/papers/2612.12963",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2e0aa9960f75",
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-07T19:00:00.000Z",
+        "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+        "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims,…",
+        "url": "https://huggingface.co/papers/2612.25095",
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
@@ -21433,6 +21457,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_e308fd948f03",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T19:00:00.000Z",
+        "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+        "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of…",
+        "url": "https://huggingface.co/papers/2612.14252",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_462c3e4ce92d",
         "date": "2026-12-11",
         "publishedAt": "2026-12-10T18:49:39.000Z",
@@ -22212,6 +22248,30 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_79fbbf840d8b",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+        "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and…",
+        "url": "https://huggingface.co/papers/2612.19947",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_57fd33a8b7aa",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+        "summary": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline…",
+        "url": "https://huggingface.co/papers/2612.19799",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -23407,6 +23467,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_1ba4ec27280b",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+        "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate…",
+        "url": "https://huggingface.co/papers/2612.22300",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_09d1b085e5ec",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety,…",
+        "url": "https://huggingface.co/papers/2612.21936",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a4c3cb4415f7",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+        "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new…",
+        "url": "https://huggingface.co/papers/2612.22634",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_20e7485230e4",
         "date": "2026-12-14",
         "publishedAt": "2026-12-13T16:00:00.000Z",
@@ -24513,6 +24609,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_91b8f24b571e",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "Grounding Dexterous World Action Models in Physical Representations",
+        "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This…",
+        "url": "https://huggingface.co/papers/2612.24998",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1463146466b9",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+        "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that…",
+        "url": "https://huggingface.co/papers/2612.24939",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1944a5b6733f",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+        "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle…",
+        "url": "https://huggingface.co/papers/2612.25016",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
         "id": "ai_6766033d8d60",
         "date": "2026-12-15",
         "publishedAt": "2026-12-14T18:32:19.000Z",
@@ -25523,6 +25655,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_e7565dd661c4",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T19:00:00.000Z",
+        "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+        "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing…",
+        "url": "https://huggingface.co/papers/2612.26079",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_3765540da7d1",
         "date": "2026-12-16",
         "publishedAt": "2026-12-15T18:46:25.000Z",
@@ -25544,6 +25688,18 @@
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
         "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_266d2480f847",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-15T18:06:26.000Z",
+        "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+        "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and…",
+        "url": "https://huggingface.co/papers/2612.25599",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
         "lang": "en"
       },
       {
@@ -25620,6 +25776,126 @@
       }
     ],
     "2026-12-17": [
+      {
+        "id": "ai_2c86f252c070",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T03:00:46.000Z",
+        "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+        "summary": "拆掉「数据围墙」，具身智能才算走出手工作坊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702040",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_9c9a7a4a948b",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T01:09:22.000Z",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_578819d0083c",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T00:21:58.000Z",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bedddb9c6bb4",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T00:00:36.000Z",
+        "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+        "summary": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702057",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_26d0393cd0d2",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T22:55:08.000Z",
+        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+        "summary": "当「强到不能公开」成为 AI 厂商的新营销话术 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702019",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_0e555d8606ec",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T22:01:11.000Z",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_57e55e4fa5c8",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T20:48:54.000Z",
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d8ba55a853df",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T20:45:00.000Z",
+        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+        "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_85874d110fab",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T20:40:00.000Z",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5e3329be4c56",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T20:38:07.000Z",
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
       {
         "id": "ai_21428610be62",
         "date": "2026-12-17",
