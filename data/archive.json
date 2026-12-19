@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-18T17:00:38.606Z",
+    "lastSyncAt": "2026-12-19T02:55:41.009Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -9,10 +9,9 @@
         "name": "Hacker News AI",
         "lang": "en",
         "homeUrl": "https://news.ycombinator.com/",
-        "status": "unreachable",
+        "status": "ok",
         "count": 0,
-        "error": "请求超时",
-        "checkedAt": "2026-12-18T17:00:28.603Z"
+        "checkedAt": "2026-12-19T02:55:39.293Z"
       },
       {
         "id": "hf-papers",
@@ -21,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-18T17:00:28.644Z"
+        "checkedAt": "2026-12-19T02:55:39.333Z"
       },
       {
         "id": "arxiv-ai",
@@ -30,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-18T17:00:28.645Z"
+        "checkedAt": "2026-12-19T02:55:39.334Z"
       },
       {
         "id": "openai-news",
@@ -39,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-18T17:00:28.647Z"
+        "checkedAt": "2026-12-19T02:55:39.335Z"
       },
       {
         "id": "techcrunch-ai",
@@ -48,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-18T17:00:28.648Z"
+        "checkedAt": "2026-12-19T02:55:39.336Z"
       },
       {
         "id": "verge-ai",
@@ -57,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-18T17:00:28.649Z"
+        "checkedAt": "2026-12-19T02:55:39.337Z"
       },
       {
         "id": "wired-ai",
@@ -66,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-18T17:00:28.650Z"
+        "checkedAt": "2026-12-19T02:55:39.338Z"
       },
       {
         "id": "mit-ai",
@@ -75,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-18T17:00:28.651Z"
+        "checkedAt": "2026-12-19T02:55:39.338Z"
       },
       {
         "id": "qbitai",
@@ -84,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-18T17:00:28.652Z"
+        "checkedAt": "2026-12-19T02:55:39.339Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 13,
-        "checkedAt": "2026-12-18T17:00:28.654Z"
+        "count": 14,
+        "checkedAt": "2026-12-19T02:55:39.341Z"
       }
     ]
   },
@@ -22676,6 +22675,18 @@
         "lang": "zh"
       },
       {
+        "id": "ai_91c9519235e2",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-14T13:55:40.000Z",
+        "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+        "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video…",
+        "url": "https://huggingface.co/papers/2612.22924",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_ecfcd031478b",
         "date": "2026-12-14",
         "publishedAt": "2026-12-14T12:00:00.000Z",
@@ -24910,6 +24921,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_31aae4aace79",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+        "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static…",
+        "url": "https://huggingface.co/papers/2612.23707",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f30c569d1220",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That…",
+        "url": "https://huggingface.co/papers/2612.25628",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_6766033d8d60",
         "date": "2026-12-15",
         "publishedAt": "2026-12-14T18:32:19.000Z",
@@ -26414,6 +26449,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_6c5c4712fcbc",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T13:51:00.000Z",
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We…",
+        "url": "https://huggingface.co/papers/2612.29393",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_d0688ed98256",
         "date": "2026-12-17",
         "publishedAt": "2026-12-17T13:41:32.000Z",
@@ -27206,6 +27253,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_272a16f1d33c",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T04:52:55.000Z",
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer,…",
+        "url": "https://huggingface.co/papers/2612.28290",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_35ef05455ce5",
         "date": "2026-12-17",
         "publishedAt": "2026-12-17T04:17:04.000Z",
@@ -27386,6 +27445,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_cbae93f8fd69",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T20:36:40.000Z",
+        "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+        "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz…",
+        "url": "https://huggingface.co/papers/2612.27739",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_21428610be62",
         "date": "2026-12-17",
         "publishedAt": "2026-12-16T19:13:34.000Z",
@@ -27496,6 +27567,18 @@
     ],
     "2026-12-18": [
       {
+        "id": "ai_d9ee6f1891c2",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T14:40:25.000Z",
+        "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+        "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+        "url": "https://www.qbitai.com/2026/12/517984.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_69a15782ac4b",
         "date": "2026-12-18",
         "publishedAt": "2026-12-18T13:57:09.000Z",
@@ -27505,6 +27588,18 @@
         "sourceId": "ifanr-ai",
         "sourceName": "爱范儿 AI 精选",
         "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_cb926cb8e6fe",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T13:33:17.000Z",
+        "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "summary": "大Bench理论是对的",
+        "url": "https://www.qbitai.com/2026/12/517972.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
         "lang": "zh"
       },
       {
@@ -27544,6 +27639,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_7937d54a3be5",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T11:30:00.000Z",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_a847c77b701c",
         "date": "2026-12-18",
         "publishedAt": "2026-12-18T11:00:00.000Z",
@@ -27580,12 +27687,60 @@
         "lang": "zh"
       },
       {
+        "id": "ai_db3aa1a0537c",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T09:38:37.000Z",
+        "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/517873.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_568fe487d6c9",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T09:38:27.000Z",
+        "title": "对话陈安妮：搞破产了都要做仿生Agent",
+        "summary": "Livo要做仿生大脑。",
+        "url": "https://www.qbitai.com/2026/12/517876.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_4c9bc0c69cfd",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T09:32:41.000Z",
+        "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+        "summary": "还是算力的问题",
+        "url": "https://www.qbitai.com/2026/12/517864.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
         "id": "ai_3aeade938fba",
         "date": "2026-12-18",
         "publishedAt": "2026-12-18T08:00:00.000Z",
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
         "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d7e1ba763c15",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T08:00:00.000Z",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
         "sourceId": "openai-news",
         "sourceName": "OpenAI News",
         "category": "model",
@@ -28132,6 +28287,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_c631d7ed2579",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T00:55:23.000Z",
+        "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+        "summary": "还能兼容92号汽油",
+        "url": "https://www.qbitai.com/2026/12/517852.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_47e1a9d9e59f",
         "date": "2026-12-18",
         "publishedAt": "2026-12-18T00:30:11.000Z",
@@ -28142,6 +28309,54 @@
         "sourceName": "爱范儿 AI 精选",
         "category": "model",
         "lang": "zh"
+      },
+      {
+        "id": "ai_82e2ef08ecd1",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d0c14dbf5a76",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_73dd2a7b8870",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d89c0cd582d7",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "industry",
+        "lang": "en"
       },
       {
         "id": "ai_65e6816bf0c9",
@@ -28219,8 +28434,8 @@
         "id": "ai_4c1ecd2700a0",
         "date": "2026-12-18",
         "publishedAt": "2026-12-17T19:30:32.000Z",
-        "title": "Small pipes could be a big business—if Autofac can automate it",
-        "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty…",
+        "title": "Small pipes could be a big business — if Autofac can automate it",
+        "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty…",
         "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
@@ -28316,7 +28531,7 @@
         "date": "2026-12-18",
         "publishedAt": "2026-12-17T18:00:08.000Z",
         "title": "Claude will now let you trigger tasks and write emails by voice",
-        "summary": "Claude can also now live translate a conversation with another person",
+        "summary": "Claude can also now live translate a conversation with another person.",
         "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
@@ -28374,11 +28589,95 @@
     ],
     "2026-12-19": [
       {
+        "id": "ai_79e86581dd11",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T01:49:53.000Z",
+        "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+        "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702719",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_079cb13ecd36",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T00:50:02.000Z",
+        "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+        "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702691",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_5d21ce2fab08",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T23:43:27.000Z",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2fe628f83eba",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T23:04:08.000Z",
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d2f963af8d6b",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T22:37:33.000Z",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7df8069ab82b",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T22:19:44.000Z",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3b7112032653",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T20:48:26.000Z",
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
         "id": "ai_d714817ae2f9",
         "date": "2026-12-19",
         "publishedAt": "2026-12-18T16:00:00.000Z",
         "title": "OpenAI adds live video chat to ChatGPT",
-        "summary": "The feature is powered by a new model called GPT-Live-1.2",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
