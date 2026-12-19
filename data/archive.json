@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-19T10:23:05.320Z",
+    "lastSyncAt": "2026-12-19T16:11:35.300Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-19T10:23:03.426Z"
+        "checkedAt": "2026-12-19T16:11:25.244Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-19T10:23:03.459Z"
+        "checkedAt": "2026-12-19T16:11:25.292Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-19T10:23:03.460Z"
+        "checkedAt": "2026-12-19T16:11:25.293Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-19T10:23:03.461Z"
+        "checkedAt": "2026-12-19T16:11:25.294Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-19T10:23:03.462Z"
+        "checkedAt": "2026-12-19T16:11:25.295Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-19T10:23:03.463Z"
+        "checkedAt": "2026-12-19T16:11:25.297Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-19T10:23:03.463Z"
+        "checkedAt": "2026-12-19T16:11:25.297Z"
       },
       {
         "id": "mit-ai",
@@ -74,16 +74,17 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-19T10:23:03.464Z"
+        "checkedAt": "2026-12-19T16:11:25.298Z"
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "lang": "zh",
         "homeUrl": "https://www.qbitai.com/",
-        "status": "ok",
-        "count": 10,
-        "checkedAt": "2026-12-19T10:23:03.465Z"
+        "status": "unreachable",
+        "count": 0,
+        "error": "请求超时",
+        "checkedAt": "2026-12-19T16:11:25.299Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +93,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 14,
-        "checkedAt": "2026-12-19T10:23:03.466Z"
+        "checkedAt": "2026-12-19T16:11:25.301Z"
       }
     ]
   },
@@ -28588,6 +28589,66 @@
       }
     ],
     "2026-12-19": [
+      {
+        "id": "ai_62ac0a4ffafc",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T15:00:00.000Z",
+        "title": "The year AI got better, and the backlash got worse",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e6d959b1ae83",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T14:00:00.000Z",
+        "title": "Of course AI can’t make GTA VI",
+        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_628588c4c4ef",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T13:00:00.000Z",
+        "title": "Our favorite Installer things of 2026",
+        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
+        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_feefc8726c64",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T13:00:00.000Z",
+        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+        "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+        "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1daaa949d45b",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-19T11:00:00.000Z",
+        "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+        "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+        "url": "https://www.wired.com/story/dune-ai-weapons-warfare",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
       {
         "id": "ai_79e86581dd11",
         "date": "2026-12-19",
