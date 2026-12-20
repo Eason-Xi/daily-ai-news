@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-19T16:11:35.300Z",
+    "lastSyncAt": "2026-12-20T02:40:29.073Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-19T16:11:25.244Z"
+        "checkedAt": "2026-12-20T02:40:19.030Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-19T16:11:25.292Z"
+        "checkedAt": "2026-12-20T02:40:19.067Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-19T16:11:25.293Z"
+        "checkedAt": "2026-12-20T02:40:19.068Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-19T16:11:25.294Z"
+        "checkedAt": "2026-12-20T02:40:19.069Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-19T16:11:25.295Z"
+        "checkedAt": "2026-12-20T02:40:19.070Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-19T16:11:25.297Z"
+        "checkedAt": "2026-12-20T02:40:19.071Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-19T16:11:25.297Z"
+        "checkedAt": "2026-12-20T02:40:19.071Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-19T16:11:25.298Z"
+        "checkedAt": "2026-12-20T02:40:19.072Z"
       },
       {
         "id": "qbitai",
@@ -84,7 +84,7 @@
         "status": "unreachable",
         "count": 0,
         "error": "请求超时",
-        "checkedAt": "2026-12-19T16:11:25.299Z"
+        "checkedAt": "2026-12-20T02:40:19.073Z"
       },
       {
         "id": "ifanr-ai",
@@ -93,7 +93,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 14,
-        "checkedAt": "2026-12-19T16:11:25.301Z"
+        "checkedAt": "2026-12-20T02:40:19.074Z"
       }
     ]
   },
@@ -28755,6 +28755,32 @@
         "sourceId": "wired-ai",
         "sourceName": "WIRED AI",
         "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "id": "ai_db3842156396",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-19T20:43:28.000Z",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a0810aa18a74",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-19T20:05:57.000Z",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
         "lang": "en"
       }
     ]
