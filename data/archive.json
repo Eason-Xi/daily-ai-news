@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-20T10:29:20.522Z",
+    "lastSyncAt": "2026-12-20T16:27:44.946Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-20T10:29:18.818Z"
+        "checkedAt": "2026-12-20T16:27:42.768Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-20T10:29:18.847Z"
+        "checkedAt": "2026-12-20T16:27:42.801Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-20T10:29:18.848Z"
+        "checkedAt": "2026-12-20T16:27:42.802Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-20T10:29:18.848Z"
+        "checkedAt": "2026-12-20T16:27:42.803Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-20T10:29:18.849Z"
+        "checkedAt": "2026-12-20T16:27:42.804Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T10:29:18.850Z"
+        "checkedAt": "2026-12-20T16:27:42.805Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T10:29:18.850Z"
+        "checkedAt": "2026-12-20T16:27:42.806Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T10:29:18.851Z"
+        "checkedAt": "2026-12-20T16:27:42.806Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T10:29:18.851Z"
+        "checkedAt": "2026-12-20T16:27:42.807Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 15,
-        "checkedAt": "2026-12-20T10:29:18.852Z"
+        "checkedAt": "2026-12-20T16:27:42.808Z"
       }
     ]
   },
@@ -28831,6 +28831,30 @@
     ],
     "2026-12-20": [
       {
+        "id": "ai_c42d35410246",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T11:59:15.000Z",
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_63fd7e0378c1",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T10:30:00.000Z",
+        "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+        "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+        "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_2c646a10d4db",
         "date": "2026-12-20",
         "publishedAt": "2026-12-20T03:11:08.000Z",
@@ -28864,6 +28888,20 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "safety",
+        "lang": "en"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "id": "ai_42f62d9a9131",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T16:10:00.000Z",
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
         "lang": "en"
       }
     ]
