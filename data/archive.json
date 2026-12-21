@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-20T16:27:44.946Z",
+    "lastSyncAt": "2026-12-21T02:56:53.161Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-20T16:27:42.768Z"
+        "checkedAt": "2026-12-21T02:56:50.290Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-20T16:27:42.801Z"
+        "checkedAt": "2026-12-21T02:56:50.329Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-20T16:27:42.802Z"
+        "checkedAt": "2026-12-21T02:56:50.331Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-20T16:27:42.803Z"
+        "checkedAt": "2026-12-21T02:56:50.332Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-20T16:27:42.804Z"
+        "checkedAt": "2026-12-21T02:56:50.333Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T16:27:42.805Z"
+        "checkedAt": "2026-12-21T02:56:50.334Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T16:27:42.806Z"
+        "checkedAt": "2026-12-21T02:56:50.335Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T16:27:42.806Z"
+        "checkedAt": "2026-12-21T02:56:50.336Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-20T16:27:42.807Z"
+        "checkedAt": "2026-12-21T02:56:50.337Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 15,
-        "checkedAt": "2026-12-20T16:27:42.808Z"
+        "count": 14,
+        "checkedAt": "2026-12-21T02:56:50.339Z"
       }
     ]
   },
@@ -16457,6 +16457,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_222c1f95b465",
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-06T19:00:00.000Z",
+        "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+        "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function…",
+        "url": "https://huggingface.co/papers/2612.11317",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_fb3623615be2",
         "date": "2026-12-07",
         "publishedAt": "2026-12-06T16:32:36.000Z",
@@ -27493,6 +27505,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_c354fc29f6cd",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+        "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models…",
+        "url": "https://huggingface.co/papers/2612.28863",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_ea7daf6e72e1",
         "date": "2026-12-17",
         "publishedAt": "2026-12-16T18:30:00.000Z",
@@ -28443,6 +28467,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_8315d7fced88",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T19:00:00.000Z",
+        "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+        "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops,…",
+        "url": "https://huggingface.co/papers/2612.30215",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_314173d4f39d",
         "date": "2026-12-18",
         "publishedAt": "2026-12-17T18:53:08.000Z",
@@ -28831,6 +28867,54 @@
     ],
     "2026-12-20": [
       {
+        "id": "ai_7308d39b6427",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T13:21:15.000Z",
+        "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+        "summary": "模型与硬件的协同边界，正在被重新定义",
+        "url": "https://www.qbitai.com/2026/12/518200.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_47b58e0c3f21",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T13:10:09.000Z",
+        "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+        "summary": "从算得更少转向硬件代价最小",
+        "url": "https://www.qbitai.com/2026/12/518186.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_4c58e7cfdac9",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T12:53:41.000Z",
+        "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+        "summary": "俄罗斯方块专治顶级AI",
+        "url": "https://www.qbitai.com/2026/12/518072.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_73c90c7e7fe9",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T12:47:42.000Z",
+        "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+        "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+        "url": "https://www.qbitai.com/2026/12/518024.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_c42d35410246",
         "date": "2026-12-20",
         "publishedAt": "2026-12-20T11:59:15.000Z",
@@ -28853,6 +28937,66 @@
         "sourceName": "WIRED AI",
         "category": "agent",
         "lang": "en"
+      },
+      {
+        "id": "ai_da86a67d4c64",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T09:23:58.000Z",
+        "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+        "summary": "科学大模型正在突破人类感知极限",
+        "url": "https://www.qbitai.com/2026/12/518027.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c172c44b4b77",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T09:19:59.000Z",
+        "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+        "summary": "一方客厅养一方机器人，专治买完吃灰",
+        "url": "https://www.qbitai.com/2026/12/518025.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_44d8c45066a3",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T07:11:46.000Z",
+        "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+        "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+        "url": "https://www.qbitai.com/2026/12/518022.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_725d67044b60",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T07:04:25.000Z",
+        "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+        "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+        "url": "https://www.qbitai.com/2026/12/518015.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_19cf8512cb23",
+        "date": "2026-12-20",
+        "publishedAt": "2026-12-20T07:02:36.000Z",
+        "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+        "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+        "url": "https://www.qbitai.com/2026/12/518018.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
       },
       {
         "id": "ai_2c646a10d4db",
@@ -28892,6 +29036,78 @@
       }
     ],
     "2026-12-21": [
+      {
+        "id": "ai_305e0e084d57",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T02:03:04.000Z",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b5bc40303c4e",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T01:00:00.000Z",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_130934babb7f",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T00:39:48.000Z",
+        "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+        "summary": "· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 · OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 · 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1702764",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_bb3ff95e9434",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T21:48:42.000Z",
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bf6839663c61",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T21:05:06.000Z",
+        "title": "US Senate passes new chip export controls",
+        "summary": "The House could take up the bill on Monday.",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ca4e49265755",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T17:26:34.000Z",
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
       {
         "id": "ai_42f62d9a9131",
         "date": "2026-12-21",
