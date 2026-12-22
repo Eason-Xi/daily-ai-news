@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-21T12:26:52.439Z",
+    "lastSyncAt": "2026-12-22T04:41:39.541Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-21T12:26:50.560Z"
+        "checkedAt": "2026-12-22T04:41:37.750Z"
       },
       {
         "id": "hf-papers",
@@ -19,8 +19,8 @@
         "lang": "en",
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
-        "count": 19,
-        "checkedAt": "2026-12-21T12:26:50.695Z"
+        "count": 20,
+        "checkedAt": "2026-12-22T04:41:37.785Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-21T12:26:50.696Z"
+        "checkedAt": "2026-12-22T04:41:37.786Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-21T12:26:50.697Z"
+        "checkedAt": "2026-12-22T04:41:37.787Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-21T12:26:50.698Z"
+        "checkedAt": "2026-12-22T04:41:37.787Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-21T12:26:50.699Z"
+        "checkedAt": "2026-12-22T04:41:37.788Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-21T12:26:50.699Z"
+        "checkedAt": "2026-12-22T04:41:37.789Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-21T12:26:50.700Z"
+        "checkedAt": "2026-12-22T04:41:37.790Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-21T12:26:50.701Z"
+        "checkedAt": "2026-12-22T04:41:37.791Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 11,
-        "checkedAt": "2026-12-21T12:26:50.702Z"
+        "count": 14,
+        "checkedAt": "2026-12-22T04:41:37.792Z"
       }
     ]
   },
@@ -9757,6 +9757,18 @@
         "sourceName": "Hugging Face Papers",
         "category": "model",
         "lang": "en"
+      },
+      {
+        "id": "ai_ba960ba74107",
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T19:00:00.000Z",
+        "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+        "summary": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess…",
+        "url": "https://huggingface.co/papers/2612.19105",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
       }
     ],
     "2026-12-01": [
@@ -14989,6 +15001,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_308f31df6742",
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-04T19:00:00.000Z",
+        "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+        "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However,…",
+        "url": "https://huggingface.co/papers/2612.08468",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_7bbc7bca5d17",
         "date": "2026-12-05",
         "publishedAt": "2026-12-04T18:52:15.000Z",
@@ -20171,6 +20195,18 @@
         "lang": "zh"
       },
       {
+        "id": "ai_2217be69bc00",
+        "date": "2026-12-10",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "title": "Firmware Vulnerability Research With Codex",
+        "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+        "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_ec8b3cc9d965",
         "date": "2026-12-10",
         "publishedAt": "2026-12-09T23:19:04.000Z",
@@ -21601,6 +21637,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_52693e90d2d2",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-10T19:00:00.000Z",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing…",
+        "url": "https://huggingface.co/papers/2612.18102",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_462c3e4ce92d",
         "date": "2026-12-11",
         "publishedAt": "2026-12-10T18:49:39.000Z",
@@ -22443,6 +22491,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_1704c1ab3a30",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+        "summary": "Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This…",
+        "url": "https://huggingface.co/papers/2612.19876",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9979a54688fd",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "title": "Waifu2D: We Animate Illustrations For You",
+        "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output…",
+        "url": "https://huggingface.co/papers/2612.20310",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_d3b3949e6ff9",
         "date": "2026-12-12",
         "publishedAt": "2026-12-11T18:23:07.000Z",
@@ -22646,6 +22718,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_dc6474960558",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T19:00:00.000Z",
+        "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+        "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti…",
+        "url": "https://huggingface.co/papers/2612.25624",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
         "lang": "en"
       },
       {
@@ -23740,6 +23824,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_330ee503b039",
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-13T19:00:00.000Z",
+        "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+        "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D…",
+        "url": "https://huggingface.co/papers/2612.22925",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -25259,6 +25355,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_7f3471413db9",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T12:18:49.000Z",
+        "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+        "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively…",
+        "url": "https://huggingface.co/papers/2612.26994",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_91d0dd82b0c3",
         "date": "2026-12-16",
         "publishedAt": "2026-12-16T12:00:00.000Z",
@@ -26485,6 +26593,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_e8b930751a1a",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T13:59:58.000Z",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+        "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are…",
+        "url": "https://huggingface.co/papers/2612.29448",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_d920b52889df",
         "date": "2026-12-17",
         "publishedAt": "2026-12-17T13:59:57.000Z",
@@ -27601,6 +27721,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_1556ca29442a",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+        "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation,…",
+        "url": "https://huggingface.co/papers/2612.29654",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d89cff690d77",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+        "summary": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative…",
+        "url": "https://huggingface.co/papers/2612.29781",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_ea7daf6e72e1",
         "date": "2026-12-17",
         "publishedAt": "2026-12-16T18:30:00.000Z",
@@ -27769,6 +27913,18 @@
         "sourceName": "WIRED AI",
         "category": "model",
         "lang": "en"
+      },
+      {
+        "id": "ai_6d736ad44801",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-18T10:50:47.000Z",
+        "title": "GPT-6.3 真能看穿你的马赛克，不必紧张",
+        "summary": "AI 并不会带来隐私的消失，现在不会 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703192",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
       },
       {
         "id": "ai_8de3cb6e49cc",
@@ -28707,6 +28863,54 @@
         "lang": "en"
       },
       {
+        "id": "ai_0bd81eb5ffaf",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T19:00:00.000Z",
+        "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+        "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an…",
+        "url": "https://huggingface.co/papers/2612.30218",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f97b7b5a9e97",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T19:00:00.000Z",
+        "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+        "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five…",
+        "url": "https://huggingface.co/papers/2612.31221",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ea1f28796b4f",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T19:00:00.000Z",
+        "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+        "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and…",
+        "url": "https://huggingface.co/papers/2612.04365",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9e3cd410b0f6",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T19:00:00.000Z",
+        "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+        "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose…",
+        "url": "https://huggingface.co/papers/2612.31328",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_314173d4f39d",
         "date": "2026-12-18",
         "publishedAt": "2026-12-17T18:53:08.000Z",
@@ -29265,6 +29469,66 @@
     ],
     "2026-12-21": [
       {
+        "id": "ai_6f66ab28bc63",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T15:00:00.000Z",
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of…",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_239a2d3d90de",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T14:52:36.000Z",
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_bc70442d24cc",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T14:34:10.000Z",
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6c6bf9729b70",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T14:00:00.000Z",
+        "title": "Introducing OpenAI Voyager",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "url": "https://openai.com/index/voyager",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_130099018c78",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T14:00:00.000Z",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon…",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_590a5bff973c",
         "date": "2026-12-21",
         "publishedAt": "2026-12-21T12:00:00.000Z",
@@ -29313,6 +29577,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_6d2fc551ca5e",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T10:55:33.000Z",
+        "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+        "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+        "url": "https://www.qbitai.com/2026/12/518369.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_f6fc3c7dfbaf",
         "date": "2026-12-21",
         "publishedAt": "2026-12-21T10:45:00.000Z",
@@ -29335,6 +29611,30 @@
         "sourceName": "爱范儿 AI 精选",
         "category": "model",
         "lang": "zh"
+      },
+      {
+        "id": "ai_161319e6b534",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T06:00:00.000Z",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f63c4d8b71c5",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T05:44:00.000Z",
+        "title": "The next generation of game development",
+        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
       },
       {
         "id": "ai_893eb9a437b3",
@@ -29853,6 +30153,30 @@
         "lang": "zh"
       },
       {
+        "id": "ai_1c9692f31592",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_996a2b0ffaad",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_bb3ff95e9434",
         "date": "2026-12-21",
         "publishedAt": "2026-12-20T21:48:42.000Z",
@@ -29898,6 +30222,344 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "model",
+        "lang": "en"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "id": "ai_b0ee2b34a77b",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T03:41:04.000Z",
+        "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/518713.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_190433c98e9f",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T03:36:11.000Z",
+        "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+        "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+        "url": "https://www.qbitai.com/2026/12/518701.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_cd2d5935feba",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T03:30:30.000Z",
+        "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+        "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+        "url": "https://www.qbitai.com/2026/12/518693.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_a90f66928831",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T03:25:17.000Z",
+        "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+        "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+        "url": "https://www.qbitai.com/2026/12/518687.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1a45ab573308",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T01:43:14.000Z",
+        "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+        "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+        "url": "https://www.qbitai.com/2026/12/518584.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d423e6667577",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T01:33:20.000Z",
+        "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+        "summary": "座舱和辅助驾驶，各配一套VLA",
+        "url": "https://www.qbitai.com/2026/12/518576.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_a6c91eb2d7e1",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T00:34:48.000Z",
+        "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+        "summary": "圣诞额度最高翻倍",
+        "url": "https://www.qbitai.com/2026/12/518477.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_14fb83d00d6d",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T00:27:16.000Z",
+        "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+        "summary": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703472",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f7416077c3ad",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T00:20:46.000Z",
+        "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+        "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703424",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_98b27bd96bd6",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-22T00:12:36.000Z",
+        "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+        "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703418",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_73718ec6f837",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T23:05:26.000Z",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7d705770141d",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T23:01:10.000Z",
+        "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+        "summary": "卓绝智慧，禁止使用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703387",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_50c18b99e2fd",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T21:55:48.000Z",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_054558035ae6",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T21:52:38.000Z",
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6d7f51d51a1d",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T21:35:40.000Z",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_803ea778c46d",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T20:14:47.000Z",
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_353ec62059fd",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:30:00.000Z",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "summary": "Pricing will remain the same for both models.",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ca72581ccdc9",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:26:41.000Z",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven…",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+        "sourceId": "mit-ai",
+        "sourceName": "MIT Tech Review AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_60c0e7ed2f24",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fe64f4ab6a82",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T18:42:33.000Z",
+        "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+        "summary": "“把AI当外挂换不来生产力”",
+        "url": "https://www.qbitai.com/2026/12/518444.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_b6808cbbb626",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T18:26:18.000Z",
+        "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+        "summary": "聚焦物理世界感知和本体控制",
+        "url": "https://www.qbitai.com/2026/12/518393.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_054103a3449e",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T18:13:37.000Z",
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4c66e0b85ebe",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T18:05:35.000Z",
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5c9f69a45347",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T17:42:29.000Z",
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_56bb3301dc62",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T17:07:13.000Z",
+        "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+        "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703355",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "safety",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_20c8fe844bd1",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T17:00:00.000Z",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1ff7ba51d8a9",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T16:45:56.000Z",
+        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+        "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1703327",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_83ded02c4e45",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T16:42:11.000Z",
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
         "lang": "en"
       }
     ]
