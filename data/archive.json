@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-24T11:59:35.058Z",
+    "lastSyncAt": "2026-12-24T18:22:48.422Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-24T11:59:32.226Z"
+        "checkedAt": "2026-12-24T18:22:45.483Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-24T11:59:32.256Z"
+        "checkedAt": "2026-12-24T18:22:45.529Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-24T11:59:32.256Z"
+        "checkedAt": "2026-12-24T18:22:45.530Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-24T11:59:32.257Z"
+        "checkedAt": "2026-12-24T18:22:45.531Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-24T11:59:32.258Z"
+        "checkedAt": "2026-12-24T18:22:45.532Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T11:59:32.259Z"
+        "checkedAt": "2026-12-24T18:22:45.533Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T11:59:32.259Z"
+        "checkedAt": "2026-12-24T18:22:45.535Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T11:59:32.260Z"
+        "checkedAt": "2026-12-24T18:22:45.536Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T11:59:32.260Z"
+        "checkedAt": "2026-12-24T18:22:45.537Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 13,
-        "checkedAt": "2026-12-24T11:59:32.261Z"
+        "count": 12,
+        "checkedAt": "2026-12-24T18:22:45.538Z"
       }
     ]
   },
@@ -27841,6 +27841,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_f46a3df0afee",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+        "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to…",
+        "url": "https://huggingface.co/papers/2612.28568",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_ea7daf6e72e1",
         "date": "2026-12-17",
         "publishedAt": "2026-12-16T18:30:00.000Z",
@@ -30969,6 +30981,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_41c97321057c",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+        "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and…",
+        "url": "https://huggingface.co/papers/2612.35372",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_ca4e49265755",
         "date": "2026-12-21",
         "publishedAt": "2026-12-20T17:26:34.000Z",
@@ -32207,6 +32231,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_3b95e8b04e36",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "Neural Cellular Automata for Combinatorial Optimization",
+        "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use…",
+        "url": "https://huggingface.co/papers/2612.37874",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6d5a2d29f33f",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+        "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these…",
+        "url": "https://huggingface.co/papers/2612.36801",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_fe64f4ab6a82",
         "date": "2026-12-22",
         "publishedAt": "2026-12-21T18:42:33.000Z",
@@ -33385,6 +33433,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_8f893a17f108",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world,…",
+        "url": "https://huggingface.co/papers/2612.38888",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_94a365408135",
         "date": "2026-12-23",
         "publishedAt": "2026-12-22T18:00:43.000Z",
@@ -33410,6 +33470,42 @@
       }
     ],
     "2026-12-24": [
+      {
+        "id": "ai_030bc2c4c896",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-24T15:00:00.000Z",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ef080b5efb91",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-24T13:08:03.000Z",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ec3aab4dd015",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-24T12:00:00.000Z",
+        "title": "The night sky is not your server farm",
+        "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
       {
         "id": "ai_8d649628f1b8",
         "date": "2026-12-24",
@@ -34188,6 +34284,32 @@
         "sourceId": "verge-ai",
         "sourceName": "The Verge AI",
         "category": "safety",
+        "lang": "en"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "ai_dd87d41dc2fa",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T18:00:00.000Z",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_e1e483354d52",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T16:01:28.000Z",
+        "title": "Why tech made us feel insane this year",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
         "lang": "en"
       }
     ]
