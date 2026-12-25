@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-25T11:51:27.423Z",
+    "lastSyncAt": "2026-12-25T18:00:35.915Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-25T11:51:25.407Z"
+        "checkedAt": "2026-12-25T18:00:26.265Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-25T11:51:25.453Z"
+        "checkedAt": "2026-12-25T18:00:26.300Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-25T11:51:25.454Z"
+        "checkedAt": "2026-12-25T18:00:26.302Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-25T11:51:25.455Z"
+        "checkedAt": "2026-12-25T18:00:26.303Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-25T11:51:25.456Z"
+        "checkedAt": "2026-12-25T18:00:26.303Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T11:51:25.458Z"
+        "checkedAt": "2026-12-25T18:00:26.304Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T11:51:25.459Z"
+        "checkedAt": "2026-12-25T18:00:26.305Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T11:51:25.459Z"
+        "checkedAt": "2026-12-25T18:00:26.306Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T11:51:25.460Z"
+        "checkedAt": "2026-12-25T18:00:26.306Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 12,
-        "checkedAt": "2026-12-25T11:51:25.462Z"
+        "checkedAt": "2026-12-25T18:00:26.308Z"
       }
     ]
   },
@@ -33661,6 +33661,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_d144207aa9ad",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+        "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case…",
+        "url": "https://huggingface.co/papers/2612.38130",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_94a365408135",
         "date": "2026-12-23",
         "publishedAt": "2026-12-22T18:00:43.000Z",
@@ -34575,6 +34587,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_6b4cd57652d9",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "Knowledge Distillation as Conditional Generation",
+        "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student…",
+        "url": "https://huggingface.co/papers/2507.14503",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -34648,6 +34672,18 @@
       }
     ],
     "2026-12-25": [
+      {
+        "id": "ai_c1091c55604d",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-25T12:00:00.000Z",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
       {
         "id": "ai_82ea2ebe5a2f",
         "date": "2026-12-25",
