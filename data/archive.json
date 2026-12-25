@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-24T18:22:48.422Z",
+    "lastSyncAt": "2026-12-25T03:42:35.402Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-24T18:22:45.483Z"
+        "checkedAt": "2026-12-25T03:42:33.848Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-24T18:22:45.529Z"
+        "checkedAt": "2026-12-25T03:42:33.898Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-24T18:22:45.530Z"
+        "checkedAt": "2026-12-25T03:42:33.899Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-24T18:22:45.531Z"
+        "checkedAt": "2026-12-25T03:42:33.900Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-24T18:22:45.532Z"
+        "checkedAt": "2026-12-25T03:42:33.901Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T18:22:45.533Z"
+        "checkedAt": "2026-12-25T03:42:33.902Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T18:22:45.535Z"
+        "checkedAt": "2026-12-25T03:42:33.902Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T18:22:45.536Z"
+        "checkedAt": "2026-12-25T03:42:33.903Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-24T18:22:45.537Z"
+        "checkedAt": "2026-12-25T03:42:33.904Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 12,
-        "checkedAt": "2026-12-24T18:22:45.538Z"
+        "checkedAt": "2026-12-25T03:42:33.905Z"
       }
     ]
   },
@@ -29573,6 +29573,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_65c6d5a1f624",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T19:00:00.000Z",
+        "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+        "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states…",
+        "url": "https://huggingface.co/papers/2612.32186",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_d714817ae2f9",
         "date": "2026-12-19",
         "publishedAt": "2026-12-18T16:00:00.000Z",
@@ -30990,6 +31002,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_049b85d44394",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "title": "Omni-Agent: Harnessing Agents for Any Modality",
+        "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest…",
+        "url": "https://huggingface.co/papers/2612.35524",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
         "lang": "en"
       },
       {
@@ -33445,6 +33469,90 @@
         "lang": "en"
       },
       {
+        "id": "ai_5b8895fbfce4",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+        "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct…",
+        "url": "https://huggingface.co/papers/2612.39846",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6f748f9ce50d",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+        "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset…",
+        "url": "https://huggingface.co/papers/2612.39800",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_209c14c97a9d",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+        "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires…",
+        "url": "https://huggingface.co/papers/2612.38897",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4e3d89fc57a0",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+        "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without…",
+        "url": "https://huggingface.co/papers/2612.39578",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_21978f3af264",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning…",
+        "url": "https://huggingface.co/papers/2612.39741",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_39272a8c8a66",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+        "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper…",
+        "url": "https://huggingface.co/papers/2612.39594",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a6022b32f0a5",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Polyphase Looped Language Models",
+        "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They…",
+        "url": "https://huggingface.co/papers/2612.39608",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_94a365408135",
         "date": "2026-12-23",
         "publishedAt": "2026-12-22T18:00:43.000Z",
@@ -34215,6 +34323,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_257287419ed0",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules…",
+        "url": "https://huggingface.co/papers/2612.31967",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -34288,6 +34408,42 @@
       }
     ],
     "2026-12-25": [
+      {
+        "id": "ai_3ce1e1fb6adb",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-25T01:13:15.000Z",
+        "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+        "summary": "17个Agent，自己把婚结了、娃养了",
+        "url": "https://www.qbitai.com/2026/12/519354.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c9c1943192d0",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-25T00:38:11.000Z",
+        "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+        "summary": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1704501",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_95c68ee57018",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T22:32:42.000Z",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "agent",
+        "lang": "en"
+      },
       {
         "id": "ai_dd87d41dc2fa",
         "date": "2026-12-25",
