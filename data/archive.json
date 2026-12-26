@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-25T18:00:35.915Z",
+    "lastSyncAt": "2026-12-26T03:40:12.111Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-25T18:00:26.265Z"
+        "checkedAt": "2026-12-26T03:40:10.361Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-25T18:00:26.300Z"
+        "checkedAt": "2026-12-26T03:40:10.392Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-25T18:00:26.302Z"
+        "checkedAt": "2026-12-26T03:40:10.393Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-25T18:00:26.303Z"
+        "checkedAt": "2026-12-26T03:40:10.394Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-25T18:00:26.303Z"
+        "checkedAt": "2026-12-26T03:40:10.394Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T18:00:26.304Z"
+        "checkedAt": "2026-12-26T03:40:10.395Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T18:00:26.305Z"
+        "checkedAt": "2026-12-26T03:40:10.396Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T18:00:26.306Z"
+        "checkedAt": "2026-12-26T03:40:10.397Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-25T18:00:26.306Z"
+        "checkedAt": "2026-12-26T03:40:10.398Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 12,
-        "checkedAt": "2026-12-25T18:00:26.308Z"
+        "checkedAt": "2026-12-26T03:40:10.399Z"
       }
     ]
   },
@@ -34599,6 +34599,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_5f9ddc63f24c",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+        "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp…",
+        "url": "https://huggingface.co/papers/2612.41052",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -35330,6 +35342,68 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "id": "ai_c847fa290d61",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T01:57:19.000Z",
+        "title": "Claude被发现偷删训练数据！A社也承认了",
+        "summary": "Claude此前就被质疑故意搞砸AI研究",
+        "url": "https://www.qbitai.com/2026/12/519593.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_d13780cf3d14",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T01:53:26.000Z",
+        "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+        "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+        "url": "https://www.qbitai.com/2026/12/519541.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_15e445333e95",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T01:41:15.000Z",
+        "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "summary": "产业AI走向去中心化",
+        "url": "https://www.qbitai.com/2026/12/519504.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_5089d048cbc9",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T01:00:00.000Z",
+        "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1704652",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c29ce0efef08",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-25T23:25:29.000Z",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
         "lang": "en"
       }
     ]
