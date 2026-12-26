@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-26T03:40:12.111Z",
+    "lastSyncAt": "2026-12-26T11:21:21.984Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-26T03:40:10.361Z"
+        "checkedAt": "2026-12-26T11:21:20.345Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-26T03:40:10.392Z"
+        "checkedAt": "2026-12-26T11:21:20.432Z"
       },
       {
         "id": "arxiv-ai",
@@ -28,8 +28,8 @@
         "lang": "en",
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
-        "count": 40,
-        "checkedAt": "2026-12-26T03:40:10.393Z"
+        "count": 0,
+        "checkedAt": "2026-12-26T11:21:20.433Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-26T03:40:10.394Z"
+        "checkedAt": "2026-12-26T11:21:20.434Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-26T03:40:10.394Z"
+        "checkedAt": "2026-12-26T11:21:20.435Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T03:40:10.395Z"
+        "checkedAt": "2026-12-26T11:21:20.436Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T03:40:10.396Z"
+        "checkedAt": "2026-12-26T11:21:20.437Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T03:40:10.397Z"
+        "checkedAt": "2026-12-26T11:21:20.438Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T03:40:10.398Z"
+        "checkedAt": "2026-12-26T11:21:20.438Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 12,
-        "checkedAt": "2026-12-26T03:40:10.399Z"
+        "count": 11,
+        "checkedAt": "2026-12-26T11:21:20.440Z"
       }
     ]
   },
@@ -35346,6 +35346,66 @@
       }
     ],
     "2026-12-26": [
+      {
+        "id": "ai_f5dc897b4abc",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T10:30:00.000Z",
+        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2092fb8ff2d6",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T10:00:00.000Z",
+        "title": "You’ll Need to Update Your Phone More Often Now",
+        "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4e7bf332ff97",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T06:31:51.000Z",
+        "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+        "summary": "从精准归因到能力演进",
+        "url": "https://www.qbitai.com/2026/12/519664.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_2dd57b3e56cf",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T06:25:13.000Z",
+        "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+        "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+        "url": "https://www.qbitai.com/2026/12/519644.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_229848f6663e",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T06:14:29.000Z",
+        "title": "千次才5元！DeepSeek开放图片搜索API",
+        "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+        "url": "https://www.qbitai.com/2026/12/519626.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
       {
         "id": "ai_c847fa290d61",
         "date": "2026-12-26",
