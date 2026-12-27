@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-27T11:29:41.451Z",
+    "lastSyncAt": "2026-12-27T17:36:09.134Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T11:29:31.414Z"
+        "checkedAt": "2026-12-27T17:36:07.694Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-27T11:29:31.445Z"
+        "checkedAt": "2026-12-27T17:36:07.739Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T11:29:31.446Z"
+        "checkedAt": "2026-12-27T17:36:07.740Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-27T11:29:31.447Z"
+        "checkedAt": "2026-12-27T17:36:07.741Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-27T11:29:31.447Z"
+        "checkedAt": "2026-12-27T17:36:07.741Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T11:29:31.448Z"
+        "checkedAt": "2026-12-27T17:36:07.742Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T11:29:31.449Z"
+        "checkedAt": "2026-12-27T17:36:07.743Z"
       },
       {
         "id": "mit-ai",
@@ -74,17 +74,16 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T11:29:31.450Z"
+        "checkedAt": "2026-12-27T17:36:07.744Z"
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "lang": "zh",
         "homeUrl": "https://www.qbitai.com/",
-        "status": "unreachable",
-        "count": 0,
-        "error": "请求超时",
-        "checkedAt": "2026-12-27T11:29:31.450Z"
+        "status": "ok",
+        "count": 10,
+        "checkedAt": "2026-12-27T17:36:07.745Z"
       },
       {
         "id": "ifanr-ai",
@@ -93,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T11:29:31.452Z"
+        "checkedAt": "2026-12-27T17:36:07.746Z"
       }
     ]
   },
@@ -35348,6 +35347,30 @@
     ],
     "2026-12-26": [
       {
+        "id": "ai_91e4af790948",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T13:50:45.000Z",
+        "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+        "summary": "一场AI之外的创业潮，已悄然展开",
+        "url": "https://www.qbitai.com/2026/12/519737.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c925bd0f3222",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T11:41:30.000Z",
+        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+        "url": "https://www.qbitai.com/2026/12/519715.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
         "id": "ai_f5dc897b4abc",
         "date": "2026-12-26",
         "publishedAt": "2026-12-26T10:30:00.000Z",
@@ -35370,6 +35393,30 @@
         "sourceName": "WIRED AI",
         "category": "model",
         "lang": "en"
+      },
+      {
+        "id": "ai_3fff20c03745",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T06:43:31.000Z",
+        "title": "OpenAI要办学校了，年薪270万招六边形校长",
+        "summary": "OpenAI要办学校了。",
+        "url": "https://www.qbitai.com/2026/12/519708.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_a42a2743e11d",
+        "date": "2026-12-26",
+        "publishedAt": "2026-12-26T06:40:41.000Z",
+        "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+        "summary": "AI的数据供给，也要拼工业化",
+        "url": "https://www.qbitai.com/2026/12/519693.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
       },
       {
         "id": "ai_4e7bf332ff97",
@@ -35494,6 +35541,54 @@
         "lang": "en"
       },
       {
+        "id": "ai_026135c38645",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T04:35:02.000Z",
+        "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+        "summary": "AI正式进入许愿创作时代",
+        "url": "https://www.qbitai.com/2026/12/519794.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_0bd361b8b5ea",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T04:32:38.000Z",
+        "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "summary": "神经网络只是通向AGI的「脚手架」吗？",
+        "url": "https://www.qbitai.com/2026/12/519778.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_0c47152d6c8b",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T02:20:08.000Z",
+        "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+        "summary": "终极目标是亲手下架Claude Code",
+        "url": "https://www.qbitai.com/2026/12/519770.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_ddf377e7c25d",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T02:15:14.000Z",
+        "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+        "summary": "张量的欧几里得几何",
+        "url": "https://www.qbitai.com/2026/12/519757.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
         "id": "ai_91b43cc492d4",
         "date": "2026-12-27",
         "publishedAt": "2026-12-26T21:30:32.000Z",
@@ -35515,6 +35610,20 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "id": "ai_1048b4170192",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T17:00:00.000Z",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
         "lang": "en"
       }
     ]
