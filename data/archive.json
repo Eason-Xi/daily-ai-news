@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-26T17:03:38.812Z",
+    "lastSyncAt": "2026-12-27T03:11:58.373Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-26T17:03:36.881Z"
+        "checkedAt": "2026-12-27T03:11:56.435Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-26T17:03:37.045Z"
+        "checkedAt": "2026-12-27T03:11:56.482Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-26T17:03:37.047Z"
+        "checkedAt": "2026-12-27T03:11:56.483Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-26T17:03:37.048Z"
+        "checkedAt": "2026-12-27T03:11:56.484Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-26T17:03:37.050Z"
+        "checkedAt": "2026-12-27T03:11:56.485Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T17:03:37.051Z"
+        "checkedAt": "2026-12-27T03:11:56.487Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T17:03:37.053Z"
+        "checkedAt": "2026-12-27T03:11:56.487Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T17:03:37.054Z"
+        "checkedAt": "2026-12-27T03:11:56.488Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-26T17:03:37.055Z"
+        "checkedAt": "2026-12-27T03:11:56.489Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 11,
-        "checkedAt": "2026-12-26T17:03:37.058Z"
+        "count": 10,
+        "checkedAt": "2026-12-27T03:11:56.491Z"
       }
     ]
   },
@@ -35464,6 +35464,32 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "safety",
+        "lang": "en"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "id": "ai_91b43cc492d4",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T21:30:32.000Z",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fc0b80cb7d7c",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T18:25:12.000Z",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
         "lang": "en"
       }
     ]
