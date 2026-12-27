@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-27T03:11:58.373Z",
+    "lastSyncAt": "2026-12-27T11:29:41.451Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T03:11:56.435Z"
+        "checkedAt": "2026-12-27T11:29:31.414Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-27T03:11:56.482Z"
+        "checkedAt": "2026-12-27T11:29:31.445Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T03:11:56.483Z"
+        "checkedAt": "2026-12-27T11:29:31.446Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-27T03:11:56.484Z"
+        "checkedAt": "2026-12-27T11:29:31.447Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-27T03:11:56.485Z"
+        "checkedAt": "2026-12-27T11:29:31.447Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T03:11:56.487Z"
+        "checkedAt": "2026-12-27T11:29:31.448Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T03:11:56.487Z"
+        "checkedAt": "2026-12-27T11:29:31.449Z"
       },
       {
         "id": "mit-ai",
@@ -74,16 +74,17 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T03:11:56.488Z"
+        "checkedAt": "2026-12-27T11:29:31.450Z"
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "lang": "zh",
         "homeUrl": "https://www.qbitai.com/",
-        "status": "ok",
-        "count": 10,
-        "checkedAt": "2026-12-27T03:11:56.489Z"
+        "status": "unreachable",
+        "count": 0,
+        "error": "请求超时",
+        "checkedAt": "2026-12-27T11:29:31.450Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +93,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-27T03:11:56.491Z"
+        "checkedAt": "2026-12-27T11:29:31.452Z"
       }
     ]
   },
@@ -35468,6 +35469,30 @@
       }
     ],
     "2026-12-27": [
+      {
+        "id": "ai_1f27a7c50a7f",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T11:00:00.000Z",
+        "title": "Vibe Printing Is the Future of Manufacturing",
+        "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_006da735500a",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T10:30:00.000Z",
+        "title": "It’s Official. I’m a Widget Guy Now",
+        "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
       {
         "id": "ai_91b43cc492d4",
         "date": "2026-12-27",
