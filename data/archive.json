@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-28T03:44:20.578Z",
+    "lastSyncAt": "2026-12-28T13:46:36.922Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T03:44:18.698Z"
+        "checkedAt": "2026-12-28T13:46:34.657Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-28T03:44:18.755Z"
+        "checkedAt": "2026-12-28T13:46:34.698Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T03:44:18.757Z"
+        "checkedAt": "2026-12-28T13:46:34.700Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-28T03:44:18.758Z"
+        "checkedAt": "2026-12-28T13:46:34.701Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-28T03:44:18.759Z"
+        "checkedAt": "2026-12-28T13:46:34.702Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T03:44:18.761Z"
+        "checkedAt": "2026-12-28T13:46:34.703Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T03:44:18.762Z"
+        "checkedAt": "2026-12-28T13:46:34.705Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T03:44:18.763Z"
+        "checkedAt": "2026-12-28T13:46:34.706Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T03:44:18.765Z"
+        "checkedAt": "2026-12-28T13:46:34.707Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 10,
-        "checkedAt": "2026-12-28T03:44:18.767Z"
+        "count": 8,
+        "checkedAt": "2026-12-28T13:46:34.709Z"
       }
     ]
   },
@@ -29609,6 +29609,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_8b94ce338f17",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T19:00:00.000Z",
+        "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+        "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar…",
+        "url": "https://huggingface.co/papers/2612.32646",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_d714817ae2f9",
         "date": "2026-12-19",
         "publishedAt": "2026-12-18T16:00:00.000Z",
@@ -31077,6 +31089,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_c37c2358a8af",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either…",
+        "url": "https://huggingface.co/papers/2612.27098",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b5dc77f0ea74",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly…",
+        "url": "https://huggingface.co/papers/2612.34357",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_ca4e49265755",
         "date": "2026-12-21",
         "publishedAt": "2026-12-20T17:26:34.000Z",
@@ -32384,6 +32420,30 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9f230c8fe752",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours…",
+        "url": "https://huggingface.co/papers/2612.37545",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ea4160aadeaa",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft…",
+        "url": "https://huggingface.co/papers/2612.37753",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
         "lang": "en"
       },
       {
@@ -33709,6 +33769,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_782a669d6b32",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically…",
+        "url": "https://huggingface.co/papers/2612.37610",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_94a365408135",
         "date": "2026-12-23",
         "publishedAt": "2026-12-22T18:00:43.000Z",
@@ -34659,6 +34731,90 @@
         "lang": "en"
       },
       {
+        "id": "ai_9c08bd1337aa",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design…",
+        "url": "https://huggingface.co/papers/2612.40707",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_44baa2468e96",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "Motion World Models for Robot Control",
+        "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a…",
+        "url": "https://huggingface.co/papers/2612.41448",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_4607e2b2d502",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+        "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling…",
+        "url": "https://huggingface.co/papers/2612.40750",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_209768ef4852",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across…",
+        "url": "https://huggingface.co/papers/2612.41334",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6b82e13ee1b4",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+        "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop…",
+        "url": "https://huggingface.co/papers/2612.40423",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6f627149143d",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+        "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile,…",
+        "url": "https://huggingface.co/papers/2612.40471",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b682e679cb2c",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without…",
+        "url": "https://huggingface.co/papers/2612.41456",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -35565,6 +35721,18 @@
     ],
     "2026-12-27": [
       {
+        "id": "ai_788dda9655bb",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T11:16:52.000Z",
+        "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/519851.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_1f27a7c50a7f",
         "date": "2026-12-27",
         "publishedAt": "2026-12-27T11:00:00.000Z",
@@ -35663,6 +35831,174 @@
     ],
     "2026-12-28": [
       {
+        "id": "ai_a99654489733",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T13:00:00.000Z",
+        "title": "I’m ready to hand my inbox over to AI",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ceb80ababb20",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T12:30:00.000Z",
+        "title": "The year AI broke our faith in the written world",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_24aa254149a0",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T12:00:00.000Z",
+        "title": "The AI race to where?",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_90e12b8072af",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T11:50:33.000Z",
+        "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+        "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1704965",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_fdf9cdf7f8e3",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T11:49:55.000Z",
+        "title": "刚刚，中国第一家年销百万的新势力诞生了",
+        "summary": "在慢行业里做确定的事",
+        "url": "https://www.qbitai.com/2026/12/519965.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_33a2b28a05e0",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T11:00:00.000Z",
+        "title": "Math Drama Is Officially the Sexiest Drama",
+        "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_91d116f3fd09",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T10:00:00.000Z",
+        "title": "The Most Dangerous People on the Internet in 2026",
+        "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+        "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
+        "sourceId": "wired-ai",
+        "sourceName": "WIRED AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ba9b0496341d",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T09:56:53.000Z",
+        "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/519961.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_f87f0bbb4b75",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T09:03:02.000Z",
+        "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+        "summary": "工业仿真迎来Scaling新维度",
+        "url": "https://www.qbitai.com/2026/12/519952.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_44d61201e927",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T07:32:44.000Z",
+        "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+        "summary": "巨头集体拉闸",
+        "url": "https://www.qbitai.com/2026/12/519945.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_ed6f12299513",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T07:02:16.000Z",
+        "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+        "summary": "成本节省率最高达66.5%",
+        "url": "https://www.qbitai.com/2026/12/519915.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_256f11e8a4ca",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T05:51:57.000Z",
+        "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+        "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+        "url": "https://www.qbitai.com/2026/12/519897.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1eb4b7be2329",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T03:59:39.000Z",
+        "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+        "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+        "url": "https://www.qbitai.com/2026/12/519893.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "safety",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_0afbe81ea15b",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T02:58:09.000Z",
+        "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+        "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+        "url": "https://www.qbitai.com/2026/12/519889.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
         "id": "ai_109e7e4dd37e",
         "date": "2026-12-28",
         "publishedAt": "2026-12-28T02:00:38.000Z",
@@ -35672,6 +36008,18 @@
         "sourceId": "ifanr-ai",
         "sourceName": "爱范儿 AI 精选",
         "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_a2b15a690ec8",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T00:37:34.000Z",
+        "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+        "summary": "6天时间，从弱BSD干到强BSD",
+        "url": "https://www.qbitai.com/2026/12/519877.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
         "lang": "zh"
       },
       {
