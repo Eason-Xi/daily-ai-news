@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-28T13:46:36.922Z",
+    "lastSyncAt": "2026-12-29T05:08:27.423Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T13:46:34.657Z"
+        "checkedAt": "2026-12-29T05:08:25.662Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-28T13:46:34.698Z"
+        "checkedAt": "2026-12-29T05:08:25.818Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T13:46:34.700Z"
+        "checkedAt": "2026-12-29T05:08:25.820Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-28T13:46:34.701Z"
+        "checkedAt": "2026-12-29T05:08:25.820Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-28T13:46:34.702Z"
+        "checkedAt": "2026-12-29T05:08:25.821Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T13:46:34.703Z"
+        "checkedAt": "2026-12-29T05:08:25.822Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T13:46:34.705Z"
+        "checkedAt": "2026-12-29T05:08:25.823Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T13:46:34.706Z"
+        "checkedAt": "2026-12-29T05:08:25.824Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-28T13:46:34.707Z"
+        "checkedAt": "2026-12-29T05:08:25.824Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 8,
-        "checkedAt": "2026-12-28T13:46:34.709Z"
+        "count": 11,
+        "checkedAt": "2026-12-29T05:08:25.826Z"
       }
     ]
   },
@@ -25439,6 +25439,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_36660849f39c",
+        "date": "2026-12-16",
+        "publishedAt": "2026-12-16T11:47:52.000Z",
+        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+        "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely…",
+        "url": "https://huggingface.co/papers/2612.27322",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_a6ffcba90b60",
         "date": "2026-12-16",
         "publishedAt": "2026-12-16T11:45:00.000Z",
@@ -32447,6 +32459,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_5538c9c670c2",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+        "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already…",
+        "url": "https://huggingface.co/papers/2612.27445",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_fe64f4ab6a82",
         "date": "2026-12-22",
         "publishedAt": "2026-12-21T18:42:33.000Z",
@@ -33781,6 +33805,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_5f0bafc6709b",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+        "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher…",
+        "url": "https://huggingface.co/papers/2612.38874",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9eac3d45a5bf",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+        "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer.…",
+        "url": "https://huggingface.co/papers/2612.38166",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_94a365408135",
         "date": "2026-12-23",
         "publishedAt": "2026-12-22T18:00:43.000Z",
@@ -34815,6 +34863,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_75ce3bd1be58",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+        "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous…",
+        "url": "https://huggingface.co/papers/2612.40160",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_addecce42ec2",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+        "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely…",
+        "url": "https://huggingface.co/papers/2612.40950",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -35525,6 +35597,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_096c9337bc45",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
+        "title": "Code2World2Action: Code-Guided World Action Models",
+        "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions…",
+        "url": "https://huggingface.co/papers/2612.42338",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_92751f6dac9b",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
+        "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+        "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist…",
+        "url": "https://huggingface.co/papers/2612.41890",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_01a86b8b7c2b",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
+        "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+        "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D…",
+        "url": "https://huggingface.co/papers/2612.42213",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_dd87d41dc2fa",
         "date": "2026-12-25",
         "publishedAt": "2026-12-24T18:00:00.000Z",
@@ -35733,6 +35841,30 @@
         "lang": "zh"
       },
       {
+        "id": "ai_aec98939348d",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T11:06:33.000Z",
+        "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/519825.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_5343d27a89f3",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T11:05:09.000Z",
+        "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+        "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+        "url": "https://www.qbitai.com/2026/12/519838.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
         "id": "ai_1f27a7c50a7f",
         "date": "2026-12-27",
         "publishedAt": "2026-12-27T11:00:00.000Z",
@@ -35743,6 +35875,18 @@
         "sourceName": "WIRED AI",
         "category": "model",
         "lang": "en"
+      },
+      {
+        "id": "ai_90e3f69be73f",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-27T10:55:06.000Z",
+        "title": "刚刚，AI解决马桶水溅屁股难题",
+        "summary": "点击查看原文完整报道与技术细节。",
+        "url": "https://www.qbitai.com/2026/12/519809.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
       },
       {
         "id": "ai_006da735500a",
@@ -35830,6 +35974,18 @@
       }
     ],
     "2026-12-28": [
+      {
+        "id": "ai_15b7a4e9afca",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-28T15:13:10.000Z",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
       {
         "id": "ai_a99654489733",
         "date": "2026-12-28",
@@ -36068,6 +36224,80 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "safety",
+        "lang": "en"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "id": "ai_8d81372a8b8b",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-29T04:00:51.000Z",
+        "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+        "summary": "全球密码体系加速迁移，移动终端该如何应对？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1704864",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "safety",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_451565717ece",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-29T02:07:36.000Z",
+        "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+        "summary": "谁允许你偷偷检查我电脑了？？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1705064",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_e4b3ddd48edc",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-29T00:41:46.000Z",
+        "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+        "summary": "· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1705017",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "safety",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c9f18b4d6afc",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T22:30:28.000Z",
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0b23b08d87a7",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T21:27:00.000Z",
+        "title": "Can a word-guessing game keep AI under control?",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_85c63f7564c7",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T20:33:01.000Z",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
         "lang": "en"
       }
     ]
