@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-29T19:20:08.266Z",
+    "lastSyncAt": "2026-12-30T03:58:20.436Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-29T19:20:05.720Z"
+        "checkedAt": "2026-12-30T03:58:18.936Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-29T19:20:05.803Z"
+        "checkedAt": "2026-12-30T03:58:18.981Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-29T19:20:05.804Z"
+        "checkedAt": "2026-12-30T03:58:18.982Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-29T19:20:05.805Z"
+        "checkedAt": "2026-12-30T03:58:18.983Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-29T19:20:05.805Z"
+        "checkedAt": "2026-12-30T03:58:18.985Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-29T19:20:05.806Z"
+        "checkedAt": "2026-12-30T03:58:18.986Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-29T19:20:05.807Z"
+        "checkedAt": "2026-12-30T03:58:18.987Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-29T19:20:05.808Z"
+        "checkedAt": "2026-12-30T03:58:18.988Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-29T19:20:05.809Z"
+        "checkedAt": "2026-12-30T03:58:18.989Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 9,
-        "checkedAt": "2026-12-29T19:20:05.810Z"
+        "count": 10,
+        "checkedAt": "2026-12-30T03:58:18.991Z"
       }
     ]
   },
@@ -32531,6 +32531,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_9dad24a0ed6f",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+        "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their…",
+        "url": "https://huggingface.co/papers/2612.37570",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_fe64f4ab6a82",
         "date": "2026-12-22",
         "publishedAt": "2026-12-21T18:42:33.000Z",
@@ -34947,6 +34959,54 @@
         "lang": "en"
       },
       {
+        "id": "ai_eae5f4f01f47",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+        "summary": "Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the…",
+        "url": "https://huggingface.co/papers/2609.35806",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c2ffc63888a9",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+        "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn…",
+        "url": "https://huggingface.co/papers/2612.40603",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a36632da0694",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+        "summary": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models…",
+        "url": "https://huggingface.co/papers/2612.40754",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fa005042838f",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+        "summary": "Physically based rendering produces much of the synthetic data that vision models train on, and Monte Carlo sampling sets its cost. A denoiser must reconstruct unbounded linear HDR radiance corrupted by heavy-tailed…",
+        "url": "https://huggingface.co/papers/2612.41484",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -36069,6 +36129,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_bbc261c5ad65",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T19:00:00.000Z",
+        "title": "Human-Centered Reinforcement Learning",
+        "summary": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL)…",
+        "url": "https://huggingface.co/papers/2612.43363",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_37ed2f2bd6b6",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T19:00:00.000Z",
+        "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+        "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels.…",
+        "url": "https://huggingface.co/papers/2612.43752",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c50bcc75fb50",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T19:00:00.000Z",
+        "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+        "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined…",
+        "url": "https://huggingface.co/papers/2612.43788",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_fc0b80cb7d7c",
         "date": "2026-12-27",
         "publishedAt": "2026-12-26T18:25:12.000Z",
@@ -36455,6 +36551,78 @@
         "lang": "en"
       },
       {
+        "id": "ai_30971d49f5af",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+        "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework…",
+        "url": "https://huggingface.co/papers/2612.45443",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cc6504d04dd5",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+        "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled…",
+        "url": "https://huggingface.co/papers/2612.45409",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_313d702f69ec",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+        "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is…",
+        "url": "https://huggingface.co/papers/2612.45348",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cb410fed6973",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+        "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action…",
+        "url": "https://huggingface.co/papers/2612.45377",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_96151579d031",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+        "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between…",
+        "url": "https://huggingface.co/papers/2612.45408",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_092d27af21f8",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+        "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on…",
+        "url": "https://huggingface.co/papers/2612.45073",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_1048b4170192",
         "date": "2026-12-28",
         "publishedAt": "2026-12-27T17:00:00.000Z",
@@ -36562,6 +36730,18 @@
         "sourceId": "ifanr-ai",
         "sourceName": "爱范儿 AI 精选",
         "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_fed84cea5cdd",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-29T07:00:11.000Z",
+        "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+        "summary": "国产算力的新家底 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1705261",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "industry",
         "lang": "zh"
       },
       {
@@ -37163,9 +37343,117 @@
         "sourceName": "TechCrunch AI",
         "category": "industry",
         "lang": "en"
+      },
+      {
+        "id": "ai_78ce597c98bb",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+        "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We…",
+        "url": "https://huggingface.co/papers/2612.46746",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_79baf1ac9c9f",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+        "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet…",
+        "url": "https://huggingface.co/papers/2612.32781",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_48d9c8fbeb8b",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+        "summary": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but…",
+        "url": "https://huggingface.co/papers/2612.46070",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
       }
     ],
     "2026-12-30": [
+      {
+        "id": "ai_7ec95aeba055",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T01:04:43.000Z",
+        "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+        "summary": "功夫再高，也怕菜刀 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1705335",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_1c888c473379",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T00:14:00.000Z",
+        "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+        "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1705285",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_674dbfc108e9",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T00:02:26.000Z",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9344b62c8f33",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T23:23:56.000Z",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f8c877cc7fa4",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T22:44:41.000Z",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_3893ff1c073a",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T20:15:00.000Z",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "opensource",
+        "lang": "en"
+      },
       {
         "id": "ai_55697b2014a8",
         "date": "2026-12-30",
