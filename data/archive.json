@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-30T12:25:05.183Z",
+    "lastSyncAt": "2026-12-31T04:07:26.256Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-30T12:25:03.318Z"
+        "checkedAt": "2026-12-31T04:07:23.928Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-30T12:25:03.432Z"
+        "checkedAt": "2026-12-31T04:07:23.959Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-30T12:25:03.433Z"
+        "checkedAt": "2026-12-31T04:07:23.960Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-30T12:25:03.433Z"
+        "checkedAt": "2026-12-31T04:07:23.961Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-30T12:25:03.434Z"
+        "checkedAt": "2026-12-31T04:07:23.961Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-30T12:25:03.435Z"
+        "checkedAt": "2026-12-31T04:07:23.962Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-30T12:25:03.436Z"
+        "checkedAt": "2026-12-31T04:07:23.963Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-30T12:25:03.437Z"
+        "checkedAt": "2026-12-31T04:07:23.963Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-30T12:25:03.437Z"
+        "checkedAt": "2026-12-31T04:07:23.964Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 11,
-        "checkedAt": "2026-12-30T12:25:03.439Z"
+        "count": 10,
+        "checkedAt": "2026-12-31T04:07:23.965Z"
       }
     ]
   },
@@ -29175,6 +29175,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_0769651b7a5b",
+        "date": "2026-12-18",
+        "publishedAt": "2026-12-17T19:00:00.000Z",
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of…",
+        "url": "https://huggingface.co/papers/2612.31360",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
         "id": "ai_314173d4f39d",
         "date": "2026-12-18",
         "publishedAt": "2026-12-17T18:53:08.000Z",
@@ -29666,6 +29678,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f53976f9615e",
+        "date": "2026-12-19",
+        "publishedAt": "2026-12-18T19:00:00.000Z",
+        "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+        "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen answering model's…",
+        "url": "https://huggingface.co/papers/2612.28931",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -35801,6 +35825,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_6c4503c24077",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
+        "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+        "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly…",
+        "url": "https://huggingface.co/papers/2612.41775",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7b8a27137702",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
+        "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+        "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a…",
+        "url": "https://huggingface.co/papers/2612.41708",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
         "id": "ai_dd87d41dc2fa",
         "date": "2026-12-25",
         "publishedAt": "2026-12-24T18:00:00.000Z",
@@ -36219,6 +36267,30 @@
         "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
         "summary": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation…",
         "url": "https://huggingface.co/papers/2612.43785",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0cdec6ff70c4",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T19:00:00.000Z",
+        "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+        "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable…",
+        "url": "https://huggingface.co/papers/2612.43775",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_737cbd92c5dc",
+        "date": "2026-12-27",
+        "publishedAt": "2026-12-26T19:00:00.000Z",
+        "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+        "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by…",
+        "url": "https://huggingface.co/papers/2606.31093",
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "model",
@@ -36704,6 +36776,66 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_47d22b96f320",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and…",
+        "url": "https://huggingface.co/papers/2612.45391",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5ced73d181ca",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+        "summary": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic…",
+        "url": "https://huggingface.co/papers/2612.44220",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a09cf4d915dc",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+        "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown…",
+        "url": "https://huggingface.co/papers/2612.44628",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0ffd020a2454",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+        "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that…",
+        "url": "https://huggingface.co/papers/2612.45362",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ba9f8fda3bb7",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+        "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot…",
+        "url": "https://huggingface.co/papers/2612.45578",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -37643,9 +37775,105 @@
         "sourceName": "Hugging Face Papers",
         "category": "model",
         "lang": "en"
+      },
+      {
+        "id": "ai_4a53dc7600c3",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared…",
+        "url": "https://huggingface.co/papers/2612.47240",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_29dd15372a17",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+        "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain…",
+        "url": "https://huggingface.co/papers/2612.47118",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_1bfc30435a7a",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+        "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal…",
+        "url": "https://huggingface.co/papers/2612.47191",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5cc1fdadc34b",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+        "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real…",
+        "url": "https://huggingface.co/papers/2612.46914",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
       }
     ],
     "2026-12-30": [
+      {
+        "id": "ai_d415fc49f808",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T15:27:00.000Z",
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cbb9f8e25f6f",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T14:28:47.000Z",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_976fc64d2cce",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T13:32:06.000Z",
+        "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+        "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+        "url": "https://www.qbitai.com/2026/12/520243.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_14b2d5809146",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T13:00:00.000Z",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "industry",
+        "lang": "en"
+      },
       {
         "id": "ai_8914a7e81871",
         "date": "2026-12-30",
@@ -37657,6 +37885,18 @@
         "sourceName": "The Verge AI",
         "category": "safety",
         "lang": "en"
+      },
+      {
+        "id": "ai_5f9892eeb8a4",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T11:51:56.000Z",
+        "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+        "summary": "10余款新品齐发，开发者突破100万",
+        "url": "https://www.qbitai.com/2026/12/520127.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "industry",
+        "lang": "zh"
       },
       {
         "id": "ai_b0383381971f",
@@ -38307,6 +38547,30 @@
         "lang": "en"
       },
       {
+        "id": "ai_c63302fabd8a",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "OCR Without Neural Nets",
+        "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the…",
+        "url": "https://huggingface.co/papers/2612.47867",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_824777b962a9",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+        "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible…",
+        "url": "https://huggingface.co/papers/2612.47551",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_55697b2014a8",
         "date": "2026-12-30",
         "publishedAt": "2026-12-29T16:05:00.000Z",
@@ -38317,6 +38581,20 @@
         "sourceName": "TechCrunch AI",
         "category": "opensource",
         "lang": "en"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "id": "ai_7ed45c5c67bb",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T00:13:44.000Z",
+        "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+        "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1705509",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "opensource",
+        "lang": "zh"
       }
     ]
   },
