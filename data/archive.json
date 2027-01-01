@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2027-01-01T04:25:52.738Z",
+    "lastSyncAt": "2027-01-01T13:17:49.192Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2027-01-01T04:25:50.925Z"
+        "checkedAt": "2027-01-01T13:17:47.241Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2027-01-01T04:25:50.963Z"
+        "checkedAt": "2027-01-01T13:17:47.284Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2027-01-01T04:25:50.964Z"
+        "checkedAt": "2027-01-01T13:17:47.285Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2027-01-01T04:25:50.964Z"
+        "checkedAt": "2027-01-01T13:17:47.286Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2027-01-01T04:25:50.965Z"
+        "checkedAt": "2027-01-01T13:17:47.287Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T04:25:50.966Z"
+        "checkedAt": "2027-01-01T13:17:47.288Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T04:25:50.966Z"
+        "checkedAt": "2027-01-01T13:17:47.289Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T04:25:50.967Z"
+        "checkedAt": "2027-01-01T13:17:47.289Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T04:25:50.967Z"
+        "checkedAt": "2027-01-01T13:17:47.290Z"
       },
       {
         "id": "ifanr-ai",
@@ -92,7 +92,7 @@
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
         "count": 9,
-        "checkedAt": "2027-01-01T04:25:50.968Z"
+        "checkedAt": "2027-01-01T13:17:47.292Z"
       }
     ]
   },
@@ -38051,6 +38051,18 @@
         "sourceName": "Hugging Face Papers",
         "category": "agent",
         "lang": "en"
+      },
+      {
+        "id": "ai_4dd6e534a7b4",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+        "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph…",
+        "url": "https://huggingface.co/papers/2612.47348",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
       }
     ],
     "2026-12-30": [
@@ -38979,6 +38991,66 @@
         "lang": "en"
       },
       {
+        "id": "ai_037859ab7fb9",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+        "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local…",
+        "url": "https://huggingface.co/papers/2612.49350",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d9210ba23627",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+        "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only…",
+        "url": "https://huggingface.co/papers/2612.49429",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_beab61504d73",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+        "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However,…",
+        "url": "https://huggingface.co/papers/2612.47860",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_df16623ce282",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+        "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an…",
+        "url": "https://huggingface.co/papers/2609.37656",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_a280e0ca9176",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+        "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a…",
+        "url": "https://huggingface.co/papers/2612.47935",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_55697b2014a8",
         "date": "2026-12-30",
         "publishedAt": "2026-12-29T16:05:00.000Z",
@@ -39053,6 +39125,66 @@
         "lang": "en"
       },
       {
+        "id": "ai_11d6f47d7014",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T08:16:03.000Z",
+        "title": "这年头具身大模型的就业面，属实有点广了啊…",
+        "summary": "模型能力用于新的行业作业任务",
+        "url": "https://www.qbitai.com/2026/12/520408.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_ffeff0e4ff82",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T08:08:17.000Z",
+        "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+        "summary": "「我们真是一群弱智。」",
+        "url": "https://www.qbitai.com/2026/12/520409.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_689ab220c484",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T07:51:19.000Z",
+        "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+        "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+        "url": "https://www.qbitai.com/2026/12/520392.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_5e81ffb2469b",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T07:40:32.000Z",
+        "title": "清华三兄弟：Skydive还需要更本质的创新",
+        "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+        "url": "https://www.qbitai.com/2026/12/520348.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "model",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_22de9d3e45cd",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T06:30:02.000Z",
+        "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+        "summary": "连10后都进命题组了",
+        "url": "https://www.qbitai.com/2026/12/520322.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
         "id": "ai_0fd1737ac40a",
         "date": "2026-12-31",
         "publishedAt": "2026-12-31T06:27:24.000Z",
@@ -39061,6 +39193,30 @@
         "url": "https://www.ifanr.com/1705670",
         "sourceId": "ifanr-ai",
         "sourceName": "爱范儿 AI 精选",
+        "category": "agent",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_afc811269d6a",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T05:28:39.000Z",
+        "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+        "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+        "url": "https://www.qbitai.com/2026/12/520317.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
+        "category": "opensource",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_2cba09c1474f",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-31T05:21:39.000Z",
+        "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+        "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+        "url": "https://www.qbitai.com/2026/12/520306.html",
+        "sourceId": "qbitai",
+        "sourceName": "量子位",
         "category": "agent",
         "lang": "zh"
       },
@@ -39579,9 +39735,537 @@
         "sourceName": "爱范儿 AI 精选",
         "category": "opensource",
         "lang": "zh"
+      },
+      {
+        "id": "ai_a445a69c7dd3",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-30T19:00:00.000Z",
+        "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive…",
+        "url": "https://huggingface.co/papers/2612.51119",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6323401a8dbe",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-30T19:00:00.000Z",
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical…",
+        "url": "https://huggingface.co/papers/2612.50249",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_943c3227d96c",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-30T19:00:00.000Z",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen…",
+        "url": "https://huggingface.co/papers/2612.51192",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
       }
     ],
     "2027-01-01": [
+      {
+        "id": "ai_c6fd94d5401c",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T13:00:00.000Z",
+        "title": "Meet the new tech laws of 2027",
+        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ed8be17efa55",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference…",
+        "url": "https://arxiv.org/abs/2612.49216",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_53f01f9d4d73",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion…",
+        "url": "https://arxiv.org/abs/2612.49247",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6df598163a5f",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+        "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an…",
+        "url": "https://arxiv.org/abs/2612.49257",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fd1ba3256c7e",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+        "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather…",
+        "url": "https://arxiv.org/abs/2612.49295",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_69c9e81b10f5",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "On the reliability of introspective self-reports in language models",
+        "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt.…",
+        "url": "https://arxiv.org/abs/2612.49305",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b09d6c3ace9b",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+        "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata…",
+        "url": "https://arxiv.org/abs/2612.49306",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f1ceda270fb9",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+        "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in…",
+        "url": "https://arxiv.org/abs/2612.49312",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7a19a7d45a97",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+        "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses…",
+        "url": "https://arxiv.org/abs/2612.49335",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_dbf1153b1d02",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+        "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels…",
+        "url": "https://arxiv.org/abs/2612.49351",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6eb7115aa2a5",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+        "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly…",
+        "url": "https://arxiv.org/abs/2612.49353",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_d9ceb4312bf6",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+        "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We…",
+        "url": "https://arxiv.org/abs/2612.49363",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_df42d5dba89a",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+        "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new…",
+        "url": "https://arxiv.org/abs/2612.49391",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f09e2bd3679f",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+        "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors…",
+        "url": "https://arxiv.org/abs/2612.49404",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_678537726a53",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+        "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built…",
+        "url": "https://arxiv.org/abs/2612.49412",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6db7ed03b86b",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+        "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate…",
+        "url": "https://arxiv.org/abs/2612.49421",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_da0cc4a33fd6",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+        "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet…",
+        "url": "https://arxiv.org/abs/2612.49431",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_fbbb2646feb5",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+        "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A…",
+        "url": "https://arxiv.org/abs/2612.49496",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_7db7be026427",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+        "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task…",
+        "url": "https://arxiv.org/abs/2612.49532",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b12fb8159dbb",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+        "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs…",
+        "url": "https://arxiv.org/abs/2612.49620",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_85b1e97ad926",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+        "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and…",
+        "url": "https://arxiv.org/abs/2612.49633",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_2d8cc52cf1a1",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+        "summary": "arXiv:2612.49639v1 Announce Type: new Abstract: An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the…",
+        "url": "https://arxiv.org/abs/2612.49639",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_89a965eb3b46",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Progress-Aware Action Generation and Selection for Web Agents",
+        "summary": "arXiv:2612.49652v1 Announce Type: new Abstract: Despite recent advances in large language models, state-of-the-art web agents still suffer from high failure rates and lag behind human performance in diverse web…",
+        "url": "https://arxiv.org/abs/2612.49652",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_414869134aea",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+        "summary": "arXiv:2612.49778v1 Announce Type: new Abstract: Cryo-electron microscopy (cryo-EM) density maps provide a common source of three-dimensional structural information for structure detection and automated model building,…",
+        "url": "https://arxiv.org/abs/2612.49778",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b2895feaf48d",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+        "summary": "arXiv:2612.49782v1 Announce Type: new Abstract: Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information…",
+        "url": "https://arxiv.org/abs/2612.49782",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_491c02945f6a",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+        "summary": "arXiv:2612.49801v1 Announce Type: new Abstract: Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far…",
+        "url": "https://arxiv.org/abs/2612.49801",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_06cdbbbcfa74",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+        "summary": "arXiv:2612.49813v1 Announce Type: new Abstract: Backpropagation makes language model adaptation far costlier than inference in memory and data. Yet many tasks admit self-distillation, where two forward passes of a…",
+        "url": "https://arxiv.org/abs/2612.49813",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5cb9d158aab3",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Learning Shared Continuous Dynamics from Unpaired Population Snapshots",
+        "summary": "arXiv:2612.49838v1 Announce Type: new Abstract: Evolving systems are often observed only as ordered, unpaired groups across stages, without tracking individuals or knowing the spacing between stages. Comparing samples…",
+        "url": "https://arxiv.org/abs/2612.49838",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_5c73a2dbb8a0",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+        "summary": "arXiv:2612.49854v1 Announce Type: new Abstract: As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the…",
+        "url": "https://arxiv.org/abs/2612.49854",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_11e4074ab8ec",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+        "summary": "arXiv:2612.49864v1 Announce Type: new Abstract: Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs)…",
+        "url": "https://arxiv.org/abs/2612.49864",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c3fc06f58bce",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+        "summary": "arXiv:2612.49873v1 Announce Type: new Abstract: Compliance work in regulated domains requires tracking cross-references across sections and applying the resulting chain to numeric or categorical decisions. Existing…",
+        "url": "https://arxiv.org/abs/2612.49873",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ce3831b229cd",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation",
+        "summary": "arXiv:2612.49878v1 Announce Type: new Abstract: Generative recommenders retrieve items by decoding their semantic identifiers with beam search. Cross-entropy training rewards the likelihood of the complete identifier.…",
+        "url": "https://arxiv.org/abs/2612.49878",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b44849b50c0e",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+        "summary": "arXiv:2612.49909v1 Announce Type: new Abstract: Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in…",
+        "url": "https://arxiv.org/abs/2612.49909",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9ae8f81a8abd",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+        "summary": "arXiv:2612.49931v1 Announce Type: new Abstract: Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one…",
+        "url": "https://arxiv.org/abs/2612.49931",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_317b6133b5f8",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+        "summary": "arXiv:2612.49951v1 Announce Type: new Abstract: Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands.…",
+        "url": "https://arxiv.org/abs/2612.49951",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c000bd545033",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+        "summary": "arXiv:2612.50002v1 Announce Type: new Abstract: An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE,…",
+        "url": "https://arxiv.org/abs/2612.50002",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_65581a48e690",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Language model personas express traits despite attenuated person-situation dynamics",
+        "summary": "arXiv:2612.50055v1 Announce Type: new Abstract: Large language models are increasingly used as synthetic participants and human proxies in behavioural and social research, but whether prompted personas reproduce stable…",
+        "url": "https://arxiv.org/abs/2612.50055",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_09dbbc907485",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+        "summary": "arXiv:2612.50070v1 Announce Type: new Abstract: Existing benchmarks for GUI agents largely evaluate whether a task is eventually completed, rather than whether an agent can adaptively batch actions, deciding both which…",
+        "url": "https://arxiv.org/abs/2612.50070",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_871f6b6ce15a",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+        "summary": "arXiv:2612.50110v1 Announce Type: new Abstract: Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make…",
+        "url": "https://arxiv.org/abs/2612.50110",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b0c0c1ed4ee5",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+        "summary": "arXiv:2612.50156v1 Announce Type: new Abstract: Autonomous research agents solve complex scientific tasks through iterative exploration to identify effective task-specific optimization strategies. However, despite…",
+        "url": "https://arxiv.org/abs/2612.50156",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_8f7c7f03556e",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+        "summary": "arXiv:2612.50182v1 Announce Type: new Abstract: Large vision-language models (LVLMs) often report findings unsupported by the reference report. Decoding methods counter this by contrasting the real and a perturbed image…",
+        "url": "https://arxiv.org/abs/2612.50182",
+        "sourceId": "arxiv-ai",
+        "sourceName": "arXiv cs.AI",
+        "category": "opensource",
+        "lang": "en"
+      },
       {
         "id": "ai_7c388816e9d3",
         "date": "2027-01-01",
