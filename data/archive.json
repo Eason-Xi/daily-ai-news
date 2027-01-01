@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2026-12-31T12:46:55.612Z",
+    "lastSyncAt": "2027-01-01T04:25:52.738Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-31T12:46:53.819Z"
+        "checkedAt": "2027-01-01T04:25:50.925Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-31T12:46:53.972Z"
+        "checkedAt": "2027-01-01T04:25:50.963Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-31T12:46:53.973Z"
+        "checkedAt": "2027-01-01T04:25:50.964Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2026-12-31T12:46:53.974Z"
+        "checkedAt": "2027-01-01T04:25:50.964Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2026-12-31T12:46:53.975Z"
+        "checkedAt": "2027-01-01T04:25:50.965Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-31T12:46:53.976Z"
+        "checkedAt": "2027-01-01T04:25:50.966Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-31T12:46:53.977Z"
+        "checkedAt": "2027-01-01T04:25:50.966Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-31T12:46:53.978Z"
+        "checkedAt": "2027-01-01T04:25:50.967Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2026-12-31T12:46:53.978Z"
+        "checkedAt": "2027-01-01T04:25:50.967Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 8,
-        "checkedAt": "2026-12-31T12:46:53.980Z"
+        "count": 9,
+        "checkedAt": "2027-01-01T04:25:50.968Z"
       }
     ]
   },
@@ -27889,6 +27889,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_c9ba2bda871e",
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than…",
+        "url": "https://huggingface.co/papers/2612.29415",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_ea7daf6e72e1",
         "date": "2026-12-17",
         "publishedAt": "2026-12-16T18:30:00.000Z",
@@ -31197,6 +31209,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_ffc29f6d6786",
+        "date": "2026-12-21",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+        "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded…",
+        "url": "https://huggingface.co/papers/2612.33914",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_ca4e49265755",
         "date": "2026-12-21",
         "publishedAt": "2026-12-20T17:26:34.000Z",
@@ -32588,6 +32612,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_c841daa9e292",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+        "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python…",
+        "url": "https://huggingface.co/papers/2612.36047",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -35103,6 +35139,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_fc86a7050e8f",
+        "date": "2026-12-24",
+        "publishedAt": "2026-12-23T19:00:00.000Z",
+        "title": "In Search of Lost Consistency in Dataset Distillation",
+        "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture…",
+        "url": "https://huggingface.co/papers/2612.43762",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_7961b417b7e5",
         "date": "2026-12-24",
         "publishedAt": "2026-12-23T18:51:10.000Z",
@@ -36935,6 +36983,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_b7ebd573bd99",
+        "date": "2026-12-28",
+        "publishedAt": "2026-12-27T19:00:00.000Z",
+        "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+        "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may…",
+        "url": "https://huggingface.co/papers/2612.44631",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_1048b4170192",
         "date": "2026-12-28",
         "publishedAt": "2026-12-27T17:00:00.000Z",
@@ -37955,6 +38015,42 @@
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
         "lang": "en"
+      },
+      {
+        "id": "ai_50aac09a6721",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+        "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge.…",
+        "url": "https://huggingface.co/papers/2612.44359",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_01210aa15525",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+        "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds…",
+        "url": "https://huggingface.co/papers/2612.45789",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_b1048d4f9249",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+        "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during…",
+        "url": "https://huggingface.co/papers/2612.46643",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
       }
     ],
     "2026-12-30": [
@@ -38823,6 +38919,66 @@
         "lang": "en"
       },
       {
+        "id": "ai_f8a16b9cbb50",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+        "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying…",
+        "url": "https://huggingface.co/papers/2612.49296",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_6d8de342b7c3",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+        "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in…",
+        "url": "https://huggingface.co/papers/2612.48314",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_766d014b7cda",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+        "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast,…",
+        "url": "https://huggingface.co/papers/2612.48191",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_9ce6db6ab326",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+        "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While…",
+        "url": "https://huggingface.co/papers/2612.47693",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
+        "id": "ai_87229fe78c3d",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+        "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its…",
+        "url": "https://huggingface.co/papers/2612.49042",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_55697b2014a8",
         "date": "2026-12-30",
         "publishedAt": "2026-12-29T16:05:00.000Z",
@@ -39423,6 +39579,44 @@
         "sourceName": "爱范儿 AI 精选",
         "category": "opensource",
         "lang": "zh"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "id": "ai_7c388816e9d3",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T00:35:20.000Z",
+        "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "url": "https://www.ifanr.com/1706118",
+        "sourceId": "ifanr-ai",
+        "sourceName": "爱范儿 AI 精选",
+        "category": "industry",
+        "lang": "zh"
+      },
+      {
+        "id": "ai_c0d9030908fd",
+        "date": "2027-01-01",
+        "publishedAt": "2026-12-31T19:27:58.000Z",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_41d836294ae9",
+        "date": "2027-01-01",
+        "publishedAt": "2026-12-31T18:30:00.000Z",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
       }
     ]
   },
