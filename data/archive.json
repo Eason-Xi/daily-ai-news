@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "lastSyncAt": "2027-01-01T13:17:49.192Z",
+    "lastSyncAt": "2027-01-02T03:55:04.642Z",
     "autoSyncIntervalMinutes": 30,
     "sourceStatuses": [
       {
@@ -11,7 +11,7 @@
         "homeUrl": "https://news.ycombinator.com/",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2027-01-01T13:17:47.241Z"
+        "checkedAt": "2027-01-02T03:55:03.112Z"
       },
       {
         "id": "hf-papers",
@@ -20,7 +20,7 @@
         "homeUrl": "https://huggingface.co/papers",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2027-01-01T13:17:47.284Z"
+        "checkedAt": "2027-01-02T03:55:03.161Z"
       },
       {
         "id": "arxiv-ai",
@@ -29,7 +29,7 @@
         "homeUrl": "https://arxiv.org/list/cs.AI/recent",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2027-01-01T13:17:47.285Z"
+        "checkedAt": "2027-01-02T03:55:03.163Z"
       },
       {
         "id": "openai-news",
@@ -38,7 +38,7 @@
         "homeUrl": "https://openai.com/news",
         "status": "ok",
         "count": 40,
-        "checkedAt": "2027-01-01T13:17:47.286Z"
+        "checkedAt": "2027-01-02T03:55:03.164Z"
       },
       {
         "id": "techcrunch-ai",
@@ -47,7 +47,7 @@
         "homeUrl": "https://techcrunch.com/category/artificial-intelligence/",
         "status": "ok",
         "count": 20,
-        "checkedAt": "2027-01-01T13:17:47.287Z"
+        "checkedAt": "2027-01-02T03:55:03.166Z"
       },
       {
         "id": "verge-ai",
@@ -56,7 +56,7 @@
         "homeUrl": "https://www.theverge.com/ai-artificial-intelligence",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T13:17:47.288Z"
+        "checkedAt": "2027-01-02T03:55:03.167Z"
       },
       {
         "id": "wired-ai",
@@ -65,7 +65,7 @@
         "homeUrl": "https://www.wired.com/tag/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T13:17:47.289Z"
+        "checkedAt": "2027-01-02T03:55:03.168Z"
       },
       {
         "id": "mit-ai",
@@ -74,7 +74,7 @@
         "homeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T13:17:47.289Z"
+        "checkedAt": "2027-01-02T03:55:03.169Z"
       },
       {
         "id": "qbitai",
@@ -83,7 +83,7 @@
         "homeUrl": "https://www.qbitai.com/",
         "status": "ok",
         "count": 10,
-        "checkedAt": "2027-01-01T13:17:47.290Z"
+        "checkedAt": "2027-01-02T03:55:03.170Z"
       },
       {
         "id": "ifanr-ai",
@@ -91,8 +91,8 @@
         "lang": "zh",
         "homeUrl": "https://www.ifanr.com/",
         "status": "ok",
-        "count": 9,
-        "checkedAt": "2027-01-01T13:17:47.292Z"
+        "count": 8,
+        "checkedAt": "2027-01-02T03:55:03.172Z"
       }
     ]
   },
@@ -32627,6 +32627,18 @@
         "lang": "en"
       },
       {
+        "id": "ai_88202c7f8c4c",
+        "date": "2026-12-22",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+        "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in…",
+        "url": "https://huggingface.co/papers/2612.36489",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
+      },
+      {
         "id": "ai_fe64f4ab6a82",
         "date": "2026-12-22",
         "publishedAt": "2026-12-21T18:42:33.000Z",
@@ -33994,6 +34006,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_19ea3914a63f",
+        "date": "2026-12-23",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better…",
+        "url": "https://huggingface.co/papers/2612.39189",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
         "lang": "en"
       },
       {
@@ -35942,6 +35966,18 @@
         "sourceId": "hf-papers",
         "sourceName": "Hugging Face Papers",
         "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_f7a8acb4eb9b",
+        "date": "2026-12-25",
+        "publishedAt": "2026-12-24T19:00:00.000Z",
+        "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing…",
+        "url": "https://huggingface.co/papers/2612.41929",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
         "lang": "en"
       },
       {
@@ -39051,6 +39087,42 @@
         "lang": "en"
       },
       {
+        "id": "ai_6e6461c998a3",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that…",
+        "url": "https://huggingface.co/papers/2612.49288",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
+        "id": "ai_0b18a391246f",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely…",
+        "url": "https://huggingface.co/papers/2612.48018",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_52f4079584b4",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in…",
+        "url": "https://huggingface.co/papers/2612.48539",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "agent",
+        "lang": "en"
+      },
+      {
         "id": "ai_55697b2014a8",
         "date": "2026-12-30",
         "publishedAt": "2026-12-29T16:05:00.000Z",
@@ -39771,6 +39843,30 @@
         "sourceName": "Hugging Face Papers",
         "category": "opensource",
         "lang": "en"
+      },
+      {
+        "id": "ai_b36c773d4143",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-30T19:00:00.000Z",
+        "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+        "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target…",
+        "url": "https://huggingface.co/papers/2612.49973",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "model",
+        "lang": "en"
+      },
+      {
+        "id": "ai_cabd9cbb4f38",
+        "date": "2026-12-31",
+        "publishedAt": "2026-12-30T19:00:00.000Z",
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and…",
+        "url": "https://huggingface.co/papers/2612.51060",
+        "sourceId": "hf-papers",
+        "sourceName": "Hugging Face Papers",
+        "category": "opensource",
+        "lang": "en"
       }
     ],
     "2027-01-01": [
@@ -40300,6 +40396,44 @@
         "sourceId": "techcrunch-ai",
         "sourceName": "TechCrunch AI",
         "category": "industry",
+        "lang": "en"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "id": "ai_51d23a277cd2",
+        "date": "2027-01-02",
+        "publishedAt": "2027-01-01T21:08:31.000Z",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "safety",
+        "lang": "en"
+      },
+      {
+        "id": "ai_ade22c93c6bf",
+        "date": "2027-01-02",
+        "publishedAt": "2027-01-01T18:00:00.000Z",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+        "sourceId": "techcrunch-ai",
+        "sourceName": "TechCrunch AI",
+        "category": "industry",
+        "lang": "en"
+      },
+      {
+        "id": "ai_953292800cf8",
+        "date": "2027-01-02",
+        "publishedAt": "2027-01-01T16:56:47.000Z",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need…",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "sourceId": "verge-ai",
+        "sourceName": "The Verge AI",
+        "category": "model",
         "lang": "en"
       }
     ]
